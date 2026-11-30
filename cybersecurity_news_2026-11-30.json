@@ -777,6 +777,16 @@
     "also_covered_by": []
   },
   {
+    "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
+    "summary": "Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats.",
+    "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
+    "published": "2026-11-30T00:00:00",
+    "source": "recordedfuture.com",
+    "category": "Ransomware",
+    "importance_score": 785,
+    "also_covered_by": []
+  },
+  {
     "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
     "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.\n\n\"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
     "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
@@ -1719,6 +1729,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network",
+    "summary": "Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link",
+    "link": "https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/",
+    "published": "2026-11-30T16:30:00",
+    "source": "infosecurity-magazine.com",
+    "category": "Other",
+    "importance_score": 322,
+    "also_covered_by": []
+  },
+  {
     "title": "RuneScape Developer Jagex Urges Password Changes After Breach",
     "summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed",
     "link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
@@ -2461,16 +2481,6 @@
     "also_covered_by": []
   },
   {
-    "title": "TAG-193’s Regional Espionage Operations",
-    "summary": "Explore joint Cisco Talos and Recorded Future research on TAG-193's cyber-espionage operations targeting government across Central Asia and the wider Commonwealth of Independent States (CIS)",
-    "link": "https://www.recordedfuture.com/blog/tag193-regional-espionage-operations",
-    "published": "2026-10-14T00:00:00",
-    "source": "recordedfuture.com",
-    "category": "Other",
-    "importance_score": 47,
-    "also_covered_by": []
-  },
-  {
     "title": "Building a Security Framework for the Agentic Enterprise",
     "summary": "In this post, Cisco Fellow Nancy Cam-Winget describes why the industry needs more concrete, vendor-neutral security architectures for agents – and provides a concrete technical example.",
     "link": "https://blogs.cisco.com/security/building-a-security-framework-for-the-agentic-enterprise/",
@@ -3061,16 +3071,6 @@
     "also_covered_by": []
   },
   {
-    "title": "UK Authorized Push Payment Losses Surge 22% as Fraudsters Steal £660m",
-    "summary": "Authorized push payment (APP) fraud increased 22% annually in the first half of the year",
-    "link": "https://www.infosecurity-magazine.com/news/uk-app-losses-surge-22-fraudsters/",
-    "published": "2026-11-25T09:29:00",
-    "source": "infosecurity-magazine.com",
-    "category": "Phishing / Scams",
-    "importance_score": 22,
-    "also_covered_by": []
-  },
-  {
     "title": "ZDNET’s best headphones of 2026: These two pairs left us impressed",
     "summary": "We tested dozens of Bluetooth headphones in 2026, but two stood out. Here’s our top picks.",
     "link": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
@@ -3171,6 +3171,16 @@
     "also_covered_by": []
   },
   {
+    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+    "summary": "No summary available",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+    "published": "Nov 30, 2026 00:00:00-0800",
+    "source": "crowdstrike.com",
+    "category": "AI & Security",
+    "importance_score": 6,
+    "also_covered_by": []
+  },
+  {
     "title": "CrowdStrike Accelerates the Shift to the Agentic SOC",
     "summary": "No summary available",
     "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/",
@@ -3247,16 +3257,6 @@
     "published": "Nov 13, 2026 00:00:00-0600",
     "source": "crowdstrike.com",
     "category": "AI & Security",
-    "importance_score": 6,
-    "also_covered_by": []
-  },
-  {
-    "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
-    "summary": "No summary available",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
-    "published": "Nov 12, 2026 00:00:00-0600",
-    "source": "crowdstrike.com",
-    "category": "Other",
     "importance_score": 6,
     "also_covered_by": []
   }
