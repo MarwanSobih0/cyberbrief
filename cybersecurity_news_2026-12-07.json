@@ -227,6 +227,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution",
+    "summary": "<p>Google fixed a vulnerability in Formbox, its web form hosting service, that let security researcher Simon Koeck run Python code on a Google server without signing in. The affected application was reachable through services.google.com and www.google.com. Google awarded Koeck $75,000 and marked the issue fixed on November 26, 2026, according to his December 7 disclosure. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/google-formbox-rce-vulnerability/\">Google Formbox Vulnerability Exposed Cloud Credentials and Enabled Remote Code Execution</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/google-formbox-rce-vulnerability/",
+    "published": "2026-12-07T12:06:54",
+    "source": "cybersecuritynews.com",
+    "category": "Vulnerability",
+    "importance_score": 1813,
+    "also_covered_by": []
+  },
+  {
     "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
     "summary": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).",
     "link": "https://blog.talosintelligence.com/java4shell/",
@@ -477,6 +487,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour",
+    "summary": "<p>Hackers used a Chilean logistics and e-commerce company’s stolen payment certificate and private key to submit 49 fraudulent payouts worth 249 million Chilean pesos, or about $265,000, in under an hour. A live payment provider accepted and processed the instructions, issuing a transaction ID for each one. The records show that the payouts entered the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/payment-certificate/\">Hackers Use Stolen Payment Certificate to Process $265,000 in Fraudulent Payouts in Under an Hour</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/payment-certificate/",
+    "published": "2026-12-07T14:20:55",
+    "source": "cybersecuritynews.com",
+    "category": "Vulnerability",
+    "importance_score": 1207,
+    "also_covered_by": []
+  },
+  {
     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
@@ -554,7 +574,9 @@
     "source": "gbhackers.com",
     "category": "Vulnerability",
     "importance_score": 1097,
-    "also_covered_by": []
+    "also_covered_by": [
+      "cybersecuritynews.com"
+    ]
   },
   {
     "title": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
@@ -614,6 +636,16 @@
     "source": "security.googleblog.com",
     "category": "Data Breach",
     "importance_score": 1050,
+    "also_covered_by": []
+  },
+  {
+    "title": "Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap",
+    "summary": "<p>Playing a Telegram voice message can hand an attacker control of a phone or computer. Kirill Firsov, co-founder and CTO of the security firm FearsOff, disclosed the remote code execution flaw on December 7, 2026. He said it hits every Telegram build released before the fix, on iOS, Android, and desktop. The trigger is a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/telegram-voice-message-flaw/\">Telegram Voice Message Flaw Lets Attackers Hack Devices with One Tap</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/telegram-voice-message-flaw/",
+    "published": "2026-12-07T13:22:54",
+    "source": "cybersecuritynews.com",
+    "category": "Vulnerability",
+    "importance_score": 1044,
     "also_covered_by": []
   },
   {
@@ -684,6 +716,16 @@
     "source": "securityweek.com",
     "category": "Ransomware",
     "importance_score": 919,
+    "also_covered_by": []
+  },
+  {
+    "title": "SnowSoul Ransomware Can Destroy Original Files and Leave Victims Unable to Recover Data",
+    "summary": "<p>SnowSoul ransomware can destroy original files before confirming that their encrypted replacements are usable. One version can accept an incomplete replacement and destroy the original anyway. Another overwrites file contents before saving information needed for decryption. In either case, obtaining the right key may not be enough to recover the data. The median publicly stated [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/snowsoul-ransomwareyou/\">SnowSoul Ransomware Can Destroy Original Files and Leave Victims Unable to Recover Data</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/snowsoul-ransomwareyou/",
+    "published": "2026-12-07T13:08:17",
+    "source": "cybersecuritynews.com",
+    "category": "Ransomware",
+    "importance_score": 913,
     "also_covered_by": []
   },
   {
@@ -774,16 +816,6 @@
     "source": "unit42.paloaltonetworks.com",
     "category": "Ransomware",
     "importance_score": 784,
-    "also_covered_by": []
-  },
-  {
-    "title": "Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources",
-    "summary": "Any website you tag as a favorite will appear across all Google AI search features as well as in Top Stories and your Discover feed.",
-    "link": "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/",
-    "published": "2026-12-01T14:39:28",
-    "source": "zdnet.com",
-    "category": "Vulnerability",
-    "importance_score": 783,
     "also_covered_by": []
   },
   {
@@ -964,7 +996,9 @@
     "source": "gbhackers.com",
     "category": "AI & Security",
     "importance_score": 636,
-    "also_covered_by": []
+    "also_covered_by": [
+      "cybersecuritynews.com"
+    ]
   },
   {
     "title": "Microsoft Active Directory Vulnerability Allows Hackers to Hijack Kerberos Service Tickets",
@@ -1004,6 +1038,16 @@
     "source": "recordedfuture.com",
     "category": "Ransomware",
     "importance_score": 631,
+    "also_covered_by": []
+  },
+  {
+    "title": "NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research Over Encryption Risks",
+    "summary": "<p>The U.S. National Security Agency is weighing broad restrictions on AI-powered cryptography research, including requiring government security clearances for some sensitive work. Reuters, citing two people familiar with the discussions, reported that the NSA is also considering limits on how commercial AI users can search for flaws in cryptographic algorithms. The proposals have not become [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/\">NSA Weighs Sweeping Restrictions on AI-Powered Cryptography Research Over Encryption Risks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/nsa-weighs-ai-cryptography-restrictions/",
+    "published": "2026-12-07T12:13:44",
+    "source": "cybersecuritynews.com",
+    "category": "Ransomware",
+    "importance_score": 620,
     "also_covered_by": []
   },
   {
@@ -1274,6 +1318,36 @@
     "source": "gbhackers.com",
     "category": "Other",
     "importance_score": 470,
+    "also_covered_by": []
+  },
+  {
+    "title": "Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious",
+    "summary": "<p>Hackers used two HashiCorp automation accounts to push malicious branches to 12 GitHub repositories on December 5, 2026, exposing what appear to be production and staging release keys. The theft could let attackers sign and distribute tampered Vault or Terraform provider updates that pass routine signature checks. As of December 7, researchers had found no [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/steal-hashicorp-release-keys/\">Hackers Steal HashiCorp Release Keys That Could Turn Trusted Terraform and Vault Updates Malicious</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
+    "published": "2026-12-07T14:41:58",
+    "source": "cybersecuritynews.com",
+    "category": "Other",
+    "importance_score": 461,
+    "also_covered_by": []
+  },
+  {
+    "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+    "summary": "<p>Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers, and contained it within 24 hours. Interac Debit, Interac e-Transfer and Interac Verified were not affected. In its December 5 disclosure, Interac said the information accessed related to fewer than 3,600 customers and fewer [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/interac-data-breach/\">Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/interac-data-breach/",
+    "published": "2026-12-07T12:18:05",
+    "source": "cybersecuritynews.com",
+    "category": "AI & Security",
+    "importance_score": 459,
+    "also_covered_by": []
+  },
+  {
+    "title": "Critical TeamViewer Vulnerability Lets an Attacker Execute Code Over a Network",
+    "summary": "<p>TeamViewer released security updates on December 7, 2026, to fix a critical vulnerability chain that could let an attacker run code on an affected device over a network without signing in. The issue, tracked as CVE-2026-125690, affects clients used with TeamViewer Remote, Tensor, and ONE. The company said it had no indication of exploitation when [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/teamviewer-remote-code-execution/\">Critical TeamViewer Vulnerability Lets an Attacker Execute Code Over a Network</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/teamviewer-remote-code-execution/",
+    "published": "2026-12-07T14:17:45",
+    "source": "cybersecuritynews.com",
+    "category": "Vulnerability",
+    "importance_score": 455,
     "also_covered_by": []
   },
   {
@@ -1676,6 +1750,16 @@
     "source": "crowdstrike.com",
     "category": "Other",
     "importance_score": 331,
+    "also_covered_by": []
+  },
+  {
+    "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
+    "summary": "Models can handle more jobs well, but a CAIS researcher thinks humans still have a few things going for them.",
+    "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
+    "published": "2026-12-07T16:15:23",
+    "source": "zdnet.com",
+    "category": "AI & Security",
+    "importance_score": 327,
     "also_covered_by": []
   },
   {
@@ -3099,6 +3183,16 @@
     "also_covered_by": []
   },
   {
+    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+    "summary": "No summary available",
+    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
+    "published": "Dec 07, 2026 00:00:00-0600",
+    "source": "crowdstrike.com",
+    "category": "Other",
+    "importance_score": 6,
+    "also_covered_by": []
+  },
+  {
     "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
     "summary": "No summary available",
     "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
@@ -3155,16 +3249,6 @@
     "published": "Dec 01, 2026 00:00:00-0600",
     "source": "crowdstrike.com",
     "category": "Other",
-    "importance_score": 6,
-    "also_covered_by": []
-  },
-  {
-    "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-    "summary": "No summary available",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-    "published": "Nov 30, 2026 00:00:00-0800",
-    "source": "crowdstrike.com",
-    "category": "AI & Security",
     "importance_score": 6,
     "also_covered_by": []
   }
