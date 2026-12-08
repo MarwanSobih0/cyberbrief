@@ -1659,6 +1659,16 @@
     "also_covered_by": []
   },
   {
+    "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+    "summary": "No summary available",
+    "link": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+    "published": "Dec 01, 2026 00:00:00-0600",
+    "source": "crowdstrike.com",
+    "category": "Other",
+    "importance_score": 331,
+    "also_covered_by": []
+  },
+  {
     "title": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
     "summary": "Some reports claim data linked the breach could include up to 274 million email addresses. Here's what to watch out for.",
     "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
@@ -2876,16 +2886,6 @@
     "source": "zdnet.com",
     "category": "Other",
     "importance_score": 17,
-    "also_covered_by": []
-  },
-  {
-    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-    "summary": "No summary available",
-    "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-    "published": "Dec 08, 2026 00:00:00-0600",
-    "source": "crowdstrike.com",
-    "category": "Other",
-    "importance_score": 6,
     "also_covered_by": []
   },
   {
