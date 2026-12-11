@@ -327,16 +327,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-    "published": "2026-11-10T21:55:03",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1375,
-    "also_covered_by": []
-  },
-  {
     "title": "Paragon Spyware Hacks Thai Opposition Leader’s iPhone, Survives iOS Updates and Steals Messages",
     "summary": "<p>A high confidence that Paragon&#8217;s mercenary spyware repeatedly infected the iPhone of Natthaphong Ruengpanyawut, leader of Thailand&#8217;s opposition People&#8217;s Party. In its report published December 10, the lab said the implant was configured to persist across restarts and iOS updates. The attacks coincided with key moments in his 2026 campaign for Prime Minister. Natthaphong, a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/thai-opposition-leaders-targeted/\">Paragon Spyware Hacks Thai Opposition Leader&#8217;s iPhone, Survives iOS Updates and Steals Messages</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/thai-opposition-leaders-targeted/",
@@ -494,26 +484,6 @@
     "source": "thecyberexpress.com",
     "category": "Data Breach",
     "importance_score": 1200,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "published": "2026-12-09T00:42:14",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1180,
-    "also_covered_by": []
-  },
-  {
-    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-    "published": "2026-11-18T02:52:04",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1176,
     "also_covered_by": []
   },
   {
@@ -777,26 +747,6 @@
     "also_covered_by": []
   },
   {
-    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "published": "2026-11-21T00:36:39",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 835,
-    "also_covered_by": []
-  },
-  {
-    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-    "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
-    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-    "published": "2026-10-21T15:26:07",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 831,
-    "also_covered_by": []
-  },
-  {
     "title": "Australia’s Cyber Rulebook Isn’t Law, but It Decides Which Systems Are Allowed to Run",
     "summary": "<p><img alt=\"Information Security Manual\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"941\" src=\"https://thecyberexpress.com/wp-content/uploads/Information-Security-Manual.webp\" title=\"Australia&#039;s Cyber Rulebook Isn&#039;t Law, but It Decides Which Systems Are Allowed to Run 19\" width=\"1672\" /></p>Information Security Manual guidance from the <a href=\"https://thecyberexpress.com/?s=Australian+Signals+Directorate\" rel=\"noopener\" target=\"_blank\">Australian Signals Directorate</a> (ASD) is not legally binding on most organisations. Yet it sets out a detailed process that determines whether a system should be allowed to operate at all, and it puts a named senior executive on the hook for accepting the risk.\n\nThe manual, known as the ISM, gives organisations a framework for protecting both IT and <a href=\"https://thecyberexpress.com/securing-operational-technology-in-meta-region/\" rel=\"noopener\" target=\"_blank\">operational technology</a> (OT) systems from <a href=\"https://thecyberexpress.com/?s=cyber+threats\" rel=\"noopener\" target=\"_blank\">cyber threats</a>.\n\nIt is written for CISOs, <a href=\"https://thecyberexpress.com/lessons-from-autonomous-ai-cyberattack/\" rel=\"noopener\" target=\"_blank\">chief information officers</a>, cyber security professionals and IT and OT managers.\n<h2><strong>Is the Information Security Manual Mandatory?</strong></h2>\nNot by default. An organisation does not have to comply with the Information <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/\" title=\"Security\">Security</a> Manual unless legislation, a direction under legislation or another lawful authority requires it. The ISM also does not override legal obligations. Where it conflicts with the law, the law wins.\n\nASD <a href=\"https://www.cyber.gov.au/ism/2026-12\" rel=\"nofollow noopener\" target=\"_blank\">points</a> organisations to laws they should be familiar with, including the Privacy Act 1988, the Archives Act 1983, the Security of Critical Infrastructure Act 2018 and the Telecommunications (Interception and Access) Act 1979.\n\nThe ISM is also not the final word on every technology. ASD notes that its operating system, application and device-specific advice may take precedence over the ISM.\n<h2>Principles and Guidelines</h2>\nThe ISM works on two levels:\n<ul>\n \t<li><strong><a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-cybersecurity/\" rel=\"noopener\" target=\"_blank\" title=\"Cyber security\">Cyber security</a> principles</strong> give strategic direction, grouped into six functions: govern, identify, protect, detect, respond and recover. Organisations should be able to show they follow them.</li>\n \t<li><strong>Cyber security guidelines</strong> give practical advice on applying those principles to each system an organisation runs.</li>\n</ul>\n<h2>The Six-Step Framework</h2>\nThe ISM's framework draws on NIST SP 800-37 Rev. 2, the US <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-risk-management/\" title=\"Risk Management\">Risk Management</a> Framework. It has six steps:\n<ol>\n \t<li><strong>Define the system.</strong> Set its boundary, business criticality, and security and resilience objectives, based on the impact if it were compromised.</li>\n \t<li><strong>Select security controls.</strong> Choose and tailor security controls, which are marked by classification level, from non-classified (NC) up to TOP SECRET (TS).</li>\n \t<li><strong>Implement security controls.</strong> Put them in place and record any difference from the plan.</li>\n \t<li><strong>Assess security controls.</strong> Check they work as intended and produce a security assessment report.</li>\n \t<li><strong>Authorise the system.</strong> A senior officer decides whether to accept the remaining risk.</li>\n \t<li><strong>Monitor the system.</strong> Keep watching threats, <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-are-risks-in-cybersecurity/\" title=\"risks\">risks</a> and controls in real time.</li>\n</ol>\n<img alt=\"Information Security Manual\" class=\"aligncenter wp-image-115863 size-full\" height=\"397\" src=\"https://thecyberexpress.com/wp-content/uploads/Information-Security-Manual-scaled-e1796624022355.png\" width=\"600\" />\n<h2>Why the Controls Are Only a Starting Point</h2>\nASD is clear that its controls are a baseline, not a complete list. Each system is different, so organisations still need to carry out their own risk analysis and decide what level of risk they can tolerate. Simply ticking off ISM controls does not mean a system is secure.\n<h2>Who Signs Off on the Risk</h2>\nThe most consequential step is the authorisation to operate. For non-classified, OFFICIAL: Sensitive, PROTECTED and SECRET systems, the authorising officer is the organisation's <a href=\"https://thecyberexpress.com/cyber-risk-management-hannah-suarez-interview/\" rel=\"noopener\" target=\"_blank\">CISO</a> or their delegate. For TOP SECRET systems, it is the Director-General of ASD.\n\nThat officer reviews a package including the system security plan, <a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-incident-response/\" rel=\"noopener\" target=\"_blank\" title=\"incident response\">incident response</a> plan, monitoring plan and assessment report. They then have three options: grant approval, grant it with limits such as reduced functionality or an expiry date, or refuse it until problems are fixed.\n\nThe responsibility also extends to suppliers. For commercial providers, the authorising officer is the CISO of the organisation they serve.\n\nAssessments for most classified levels can be carried out by an organisation's own assessors or by IRAP assessors. For TOP SECRET systems, ASD assessors or their delegates do the work.\n<h2>Approval Can Be Withdrawn</h2>\nAuthorisation is not permanent. Under continuous monitoring, <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-security-events/\" title=\"events\">events</a> such as a new threat, a major incident, ineffective controls or major architectural changes can trigger a fresh assessment. If the risk is no longer acceptable, the authorising officer can restrict the system or revoke its approval entirely.\n\n<span style=\"color: #ff0000;\"><strong><em>(Disclaimer: This article is based on third-party research and publicly available information, credited where applicable. The <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" style=\"color: #ff0000;\" title=\"Cyber\">Cyber</a> Express does not endorse any product or service mentioned. Readers are advised to verify information independently and consult qualified professionals before acting on it.)</em></strong></span>",
     "link": "https://thecyberexpress.com/information-security-manual-asd-framework/",
@@ -947,16 +897,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "published": "2026-12-02T15:17:48",
-    "source": "krebsonsecurity.com",
-    "category": "Data Breach",
-    "importance_score": 708,
-    "also_covered_by": []
-  },
-  {
     "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
     "summary": "How cybercriminals prepare for Black Friday: phishing, scams and malware targeting online shoppers and gamers, GTA VI- and wellness-related schemes, and fake sales spam.",
     "link": "https://securelist.com/black-friday-threat-report-2026/122061/",
@@ -964,16 +904,6 @@
     "source": "securelist.com",
     "category": "Phishing / Scams",
     "importance_score": 704,
-    "also_covered_by": []
-  },
-  {
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "published": "2026-12-11T13:07:34",
-    "source": "krebsonsecurity.com",
-    "category": "Policy / Law",
-    "importance_score": 686,
     "also_covered_by": []
   },
   {
@@ -994,26 +924,6 @@
     "source": "blog.talosintelligence.com",
     "category": "Vulnerability",
     "importance_score": 665,
-    "also_covered_by": []
-  },
-  {
-    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-    "published": "2026-12-10T21:38:10",
-    "source": "bleepingcomputer.com",
-    "category": "Other",
-    "importance_score": 664,
-    "also_covered_by": []
-  },
-  {
-    "title": "Who Runs the Ransomware Group Qilin?",
-    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-    "published": "2026-11-11T18:06:01",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 655,
     "also_covered_by": []
   },
   {
@@ -1264,6 +1174,16 @@
     "source": "helpnetsecurity.com",
     "category": "Policy / Law",
     "importance_score": 500,
+    "also_covered_by": []
+  },
+  {
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "published": "2026-12-10T21:38:10",
+    "source": "bleepingcomputer.com",
+    "category": "Other",
+    "importance_score": 499,
     "also_covered_by": []
   },
   {
@@ -1896,16 +1816,6 @@
     "source": "welivesecurity.com",
     "category": "Other",
     "importance_score": 337,
-    "also_covered_by": []
-  },
-  {
-    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-    "published": "2026-11-03T02:24:31",
-    "source": "krebsonsecurity.com",
-    "category": "Phishing / Scams",
-    "importance_score": 336,
     "also_covered_by": []
   },
   {
@@ -2576,16 +2486,6 @@
     "source": "unit42.paloaltonetworks.com",
     "category": "AI & Security",
     "importance_score": 127,
-    "also_covered_by": []
-  },
-  {
-    "title": "Want to Rent an Internet Address at the White House?",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-    "published": "2026-11-05T04:36:17",
-    "source": "krebsonsecurity.com",
-    "category": "Other",
-    "importance_score": 115,
     "also_covered_by": []
   },
   {
