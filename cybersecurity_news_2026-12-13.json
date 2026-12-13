@@ -297,16 +297,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-    "published": "2026-11-10T21:55:03",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1375,
-    "also_covered_by": []
-  },
-  {
     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
     "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
     "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
@@ -467,16 +457,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-    "published": "2026-11-18T02:52:04",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1176,
-    "also_covered_by": []
-  },
-  {
     "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
     "summary": "<p>Our analysis of Com affiliate vishing attacks, cloud data theft and extortion campaigns targeting healthcare and finance, with actionable defense guidance.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/\">Dialing for Data: Inside the Com’s High-Profile Heists</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
     "link": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/",
@@ -557,16 +537,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "published": "2026-12-09T00:42:14",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1000,
-    "also_covered_by": []
-  },
-  {
     "title": "FBI Most Wanted Fraudster Returned From Vietnam to Face $142M Medicare Charges",
     "summary": "<p><img alt=\"Medicare fraud scheme\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"527\" src=\"https://thecyberexpress.com/wp-content/uploads/Medicare-fraud-scheme-e1796622956174.webp\" title=\"FBI Most Wanted Fraudster Returned From Vietnam to Face $142M Medicare Charges 22\" width=\"600\" /></p>Medicare fraud scheme charges have caught up with a fugitive who spent years out of reach. Emylee Thai, 42, a former Houston-area laboratory owner on the FBI's Most Wanted Fraudsters list, has been returned to the Southern District of Texas after being removed from Vietnam.\n\nProsecutors allege she was behind a $142 million scheme involving genetic testing, then wiped evidence, cut off her ankle monitor and left the country on a private plane under a false identity.\n\nThai made her initial appearance before US Magistrate Judge Jason B. Libby and remains in detention.\n<h2><strong>How the Alleged Medicare Fraud Scheme Worked</strong></h2>\nAccording to the <a href=\"https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme\" rel=\"nofollow noopener\" target=\"_blank\">superseding indictment</a>, Thai owned ApolloMDx, an independent clinical laboratory in Harris County, Texas.\n\nFrom about December 2019 to May 2022, Thai and others allegedly submitted around $142 million in false and <a href=\"https://thecyberexpress.com/bluewater-health-cyberattack-daixin-team/\" rel=\"noopener\" target=\"_blank\">fraudulent claims</a> to Medicare for genetic tests that were:\n<ul>\n \t<li>Medically unnecessary</li>\n \t<li>Induced by illegal kickbacks and bribes</li>\n \t<li>Based on fabricated doctors' orders</li>\n</ul>\nMedicare paid about $95 million on those claims.\n\n[caption id=\"attachment_115852\" align=\"aligncenter\" width=\"600\"]<img alt=\"Medicare fraud scheme\" class=\"wp-image-115852 size-full\" height=\"527\" src=\"https://thecyberexpress.com/wp-content/uploads/Medicare-fraud-scheme-e1796622956174.webp\" width=\"600\" /> Image Source: DOJ[/caption]\n<h2><strong>Deleted Devices and a Cut Ankle Monitor</strong></h2>\nThe case goes beyond billing. A separate indictment alleges that after Thai's first arrest in June 2022, she directed others to remotely delete all <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> from devices that law enforcement had seized. The pretext was that the devices had been lost abroad. That conduct is the basis for the obstruction of justice charge.\n\nThai was then released on pretrial conditions that included GPS location monitoring. Prosecutors say she cut off her ankle monitor and flew to Vietnam on a private plane using a false identity. A federal arrest warrant was issued in December 2022.\n\nRather than face a jury, she allegedly cut off her ankle monitor and fled the country,\" said Assistant Attorney <a class=\"wpil_keyword_link\" href=\"https://cyble.com/general/\" rel=\"noopener\" target=\"_blank\" title=\"General\">General</a> Colin M. McDonald of the Justice Department's National <a class=\"wpil_keyword_link\" href=\"https://cyble.com/cybercrime/fraud/\" rel=\"noopener\" target=\"_blank\" title=\"Fraud\">Fraud</a> Enforcement Division.\n<h2><strong>The Charges and Possible Penalties</strong></h2>\nThai faces:\n<ul>\n \t<li>One count of conspiracy to commit health care fraud</li>\n \t<li>Two counts of conspiracy to defraud the United States and pay and receive health care kickbacks</li>\n \t<li>Four counts of payment of health care kickbacks</li>\n \t<li>One count of destruction and alteration of records in a federal investigation</li>\n</ul>\nIf convicted, she faces up to 20 years in prison for the records count, up to 10 years for each health care fraud conspiracy and kickback count, and up to five years for each kickback conspiracy count.\n<h2><strong>Who Is on the Most Wanted Fraudsters List?</strong></h2>\nThe <a href=\"https://thecyberexpress.com/fbi-seizes-virtualine-domain-over/\" rel=\"noopener\" target=\"_blank\">FBI</a> launched its Most Wanted Fraudsters list in June 2026 to track down fugitives accused of defrauding taxpayers and other victims. Thai is the sixth person on the list returned to face charges.\n\nFBI Director Kash Patel said the six captured so far are allegedly responsible for more than $2 billion in combined fraud and were on the run for over 4,000 days in total before their arrests.\n<h2><strong>Who Investigated the Medicare Fraud Scheme</strong></h2>\nThe FBI, the Department of Health and Human Services Office of Inspector General (HHS-OIG) and the Texas Attorney General's Office Medicaid Fraud Control Unit investigated the case. The Justice Department's Office of International Affairs helped secure Thai's return, and the Fraud Division's Health Care Fraud Section is prosecuting.\n\n\"No matter how far a fugitive flees or how long it takes, HHS-OIG will relentlessly pursue anyone who defrauds Medicare and Medicaid,\" said Inspector General T. March Bell.\n<h2><strong>What Remains Unclear</strong></h2>\nThe <a class=\"wpil_keyword_link\" href=\"https://cyble.com/announcement/\" rel=\"noopener\" target=\"_blank\" title=\"announcement\">announcement</a> does not name the others allegedly involved in the scheme, say how much of the $95 million may be recovered, or explain how authorities located Thai in Vietnam.\n\nAn indictment is an allegation. Thai is presumed innocent unless and until proven guilty in a court of law.\n\n<span style=\"color: #ff0000;\"><strong><em>(Disclaimer: This article is based on third-party research and publicly available information, credited where applicable. The <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" style=\"color: #ff0000;\" title=\"Cyber\">Cyber</a> Express does not endorse any product or service mentioned. Readers are advised to verify information independently and consult qualified professionals before acting on it.)</em></strong></span>",
     "link": "https://thecyberexpress.com/medicare-fraud-scheme-lab-owner-back/",
@@ -637,6 +607,16 @@
     "also_covered_by": []
   },
   {
+    "title": "pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks",
+    "summary": "<p>The pgAdmin Development Team released pgAdmin 4 version 9.20 on December 10, 2026, fixing 14 vulnerabilities in the open-source tool used to manage PostgreSQL databases. The update closes a critical Kerberos login bypass and two flaws that could let attackers run operating system commands. Other fixes address unauthorized SQL execution, missing multi-factor authentication checks, and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/pgadmin-4/\">pgAdmin 4 Discloses 14 Security Flaws, Including Critical Login Bypass and Code Execution Risks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/pgadmin-4/",
+    "published": "2026-12-11T12:49:20",
+    "source": "cybersecuritynews.com",
+    "category": "Vulnerability",
+    "importance_score": 913,
+    "also_covered_by": []
+  },
+  {
     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -664,26 +644,6 @@
     "source": "cyberscoop.com",
     "category": "Vulnerability",
     "importance_score": 860,
-    "also_covered_by": []
-  },
-  {
-    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "published": "2026-11-21T00:36:39",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 835,
-    "also_covered_by": []
-  },
-  {
-    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-    "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
-    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-    "published": "2026-10-21T15:26:07",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 831,
     "also_covered_by": []
   },
   {
@@ -767,6 +727,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers",
+    "summary": "<p>Ryanair confirmed on Friday, December 11, that a data breach at payment provider APEXX exposed personal information belonging to approximately 500,000 passengers. The Irish airline said the affected data included names, contact details and booking reference numbers. No payment information was accessed, and the breach occurred within APEXX’s systems, not Ryanair’s own IT systems. Ryanair [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ryanair-confirms-data-breach/\">Ryanair Confirms Data Breach Exposing Personal Information of 500,000 Passengers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/ryanair-confirms-data-breach/",
+    "published": "2026-12-12T04:32:40",
+    "source": "cybersecuritynews.com",
+    "category": "Data Breach",
+    "importance_score": 765,
+    "also_covered_by": []
+  },
+  {
     "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
     "summary": "But can Americans ever really kick their Meta addiction?",
     "link": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
@@ -814,6 +784,16 @@
     "source": "securityweek.com",
     "category": "Data Breach",
     "importance_score": 757,
+    "also_covered_by": []
+  },
+  {
+    "title": "Deloitte Confirms Data Breach Exposing US Employee Payroll Records",
+    "summary": "<p>Deloitte confirmed on December 11 that an unauthorized third party accessed internal data tied to US employee payroll records, exposing personal information belonging to some staff. The accounting and consulting firm said no clients or client systems were affected. Deloitte did not say how many employees were affected or identify the specific information exposed. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/deloitte-confirms-data-breach/\">Deloitte Confirms Data Breach Exposing US Employee Payroll Records</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/deloitte-confirms-data-breach/",
+    "published": "2026-12-12T03:42:18",
+    "source": "cybersecuritynews.com",
+    "category": "Data Breach",
+    "importance_score": 756,
     "also_covered_by": []
   },
   {
@@ -867,6 +847,16 @@
     "also_covered_by": []
   },
   {
+    "title": "PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications",
+    "summary": "<p>PhantomPulse, a Windows remote access trojan (RAT), can now run PowerShell without launching powershell.exe. The updated malware also changes how it finds its command-and-control (C2) server: it still reads public blockchain transactions, but the server address is harder to recover, and a sender check blocks a redirection technique that worked against the earlier version. The [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/phantompulse-rat/\">PhantomPulse RAT Adds In-Process PowerShell and Encrypted Blockchain C2 Communications</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/phantompulse-rat/",
+    "published": "2026-12-11T16:08:55",
+    "source": "cybersecuritynews.com",
+    "category": "Ransomware",
+    "importance_score": 710,
+    "also_covered_by": []
+  },
+  {
     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -874,16 +864,6 @@
     "source": "bleepingcomputer.com",
     "category": "Data Breach",
     "importance_score": 709,
-    "also_covered_by": []
-  },
-  {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "published": "2026-12-02T15:17:48",
-    "source": "krebsonsecurity.com",
-    "category": "Data Breach",
-    "importance_score": 708,
     "also_covered_by": []
   },
   {
@@ -904,16 +884,6 @@
     "source": "microsoft.com",
     "category": "Other",
     "importance_score": 674,
-    "also_covered_by": []
-  },
-  {
-    "title": "Who Runs the Ransomware Group Qilin?",
-    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-    "published": "2026-11-11T18:06:01",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 655,
     "also_covered_by": []
   },
   {
@@ -997,6 +967,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops",
+    "summary": "<p>Microsoft has resolved a Microsoft 365 outage that caused sign-in errors for some users of its desktop apps on December 12, 2026. The company tracked the disruption as OP1589375 and said it confirmed recovery through service monitoring and checks with affected users. Microsoft’s public resolution notice did not identify what triggered the errors, how many [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/\">Microsoft 365 Outage Leaves Users Stuck in Desktop Sign-In Loops</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/",
+    "published": "2026-12-13T05:41:30",
+    "source": "cybersecuritynews.com",
+    "category": "Other",
+    "importance_score": 604,
+    "also_covered_by": []
+  },
+  {
     "title": "Hackers Deploy RMM Malware to Steal Passwords and Bypass MFA on Windows Systems",
     "summary": "<p>A newly disclosed custom remote monitoring and management (RMM) malware framework harvests Windows credentials and gives operators covert desktop access. In its December 9 report, the Cyderes team identified approximately 200 real infected hosts across several countries. The exposed operator panel listed more than 30,000 registered agents, including sandbox instances, so registrations are not a [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/rmm-malware-steal-passwords-windows/\">Hackers Deploy RMM Malware to Steal Passwords and Bypass MFA on Windows Systems</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/rmm-malware-steal-passwords-windows/",
@@ -1027,6 +1007,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+    "summary": "<p>Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister and in the months that followed. The commercial surveillance tool was configured to keep some functions running after the phone restarted or installed an iOS update, raising the possibility that its operator retained access for much [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/powerful-spyware/\">Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/powerful-spyware/",
+    "published": "2026-12-11T15:42:12",
+    "source": "cybersecuritynews.com",
+    "category": "Other",
+    "importance_score": 561,
+    "also_covered_by": []
+  },
+  {
     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
     "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
     "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
@@ -1044,16 +1034,6 @@
     "source": "infosecurity-magazine.com",
     "category": "Phishing / Scams",
     "importance_score": 522,
-    "also_covered_by": []
-  },
-  {
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "published": "2026-12-11T13:07:34",
-    "source": "krebsonsecurity.com",
-    "category": "Policy / Law",
-    "importance_score": 506,
     "also_covered_by": []
   },
   {
@@ -1194,6 +1174,16 @@
     "source": "infosecurity-magazine.com",
     "category": "Ransomware",
     "importance_score": 472,
+    "also_covered_by": []
+  },
+  {
+    "title": "AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours",
+    "summary": "<p>An AI agent operated inside an unnamed financial company for 54 hours and accessed 15.6 million records, according to Group-IB’s Dec. 10 disclosure. Investigators recovered the agent’s logs from a server controlled by the attacker, giving them a view of what the software did during the intrusion. The logs showed that the agent generated more [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-agent-breach-financial-firms/\">AI Agent Breaks Into Financial Firm and Accesses 15.6 Million Records in 54 Hours</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/ai-agent-breach-financial-firms/",
+    "published": "2026-12-13T15:58:46",
+    "source": "cybersecuritynews.com",
+    "category": "AI & Security",
+    "importance_score": 454,
     "also_covered_by": []
   },
   {
@@ -1479,16 +1469,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-    "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-    "published": "2026-11-03T02:24:31",
-    "source": "krebsonsecurity.com",
-    "category": "Phishing / Scams",
-    "importance_score": 336,
-    "also_covered_by": []
-  },
-  {
     "title": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
     "summary": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
     "link": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
@@ -1506,6 +1486,16 @@
     "source": "zdnet.com",
     "category": "Policy / Law",
     "importance_score": 331,
+    "also_covered_by": []
+  },
+  {
+    "title": "PHP2Shell Fixes Cluster Among Big Providers as Direct Vendor Exposure Lingers, Panorays Finds",
+    "summary": "<p>A small group of large infrastructure providers accounts for much of the progress enterprises have made against PHP2Shell, while the vendors that companies contract with directly have been far slower to act, according to new research from Panorays, a provider of third-party cyber risk management solutions. Panorays compared external attack surface data collected on October [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/\">PHP2Shell Fixes Cluster Among Big Providers as Direct Vendor Exposure Lingers, Panorays Finds</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/php2shell-fixes-cluster-among-big-providers-as-direct-vendor-exposure-lingers-panorays-finds/",
+    "published": "2026-12-11T18:11:57",
+    "source": "cybersecuritynews.com",
+    "category": "Other",
+    "importance_score": 330,
     "also_covered_by": []
   },
   {
@@ -1546,6 +1536,26 @@
     "source": "gbhackers.com",
     "category": "Other",
     "importance_score": 313,
+    "also_covered_by": []
+  },
+  {
+    "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+    "summary": "<p>GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details. GitHub said it found no evidence that the attacker accessed customer enterprises, organizations, repositories, or data stored in them. The information came from files GitHub [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/github-data-breach-customer/\">GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/github-data-breach-customer/",
+    "published": "2026-12-11T15:58:42",
+    "source": "cybersecuritynews.com",
+    "category": "Other",
+    "importance_score": 313,
+    "also_covered_by": []
+  },
+  {
+    "title": "CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations",
+    "summary": "<p>A China-linked hacking group has used the ARTEX AI framework to target approximately 290 organizations across nearly 60 countries and territories, CrowdStrike said in a December 10 update. The group, tracked as VAPOR PANDA, went after government ministries, telecom providers, research organizations and companies in sectors such as defense, semiconductors and critical minerals. The figure [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-ai/\">CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
+    "link": "https://cybersecuritynews.com/artex-ai/",
+    "published": "2026-12-11T13:10:20",
+    "source": "cybersecuritynews.com",
+    "category": "AI & Security",
+    "importance_score": 310,
     "also_covered_by": []
   },
   {
@@ -2206,16 +2216,6 @@
     "source": "unit42.paloaltonetworks.com",
     "category": "AI & Security",
     "importance_score": 127,
-    "also_covered_by": []
-  },
-  {
-    "title": "Want to Rent an Internet Address at the White House?",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-    "published": "2026-11-05T04:36:17",
-    "source": "krebsonsecurity.com",
-    "category": "Other",
-    "importance_score": 115,
     "also_covered_by": []
   },
   {
