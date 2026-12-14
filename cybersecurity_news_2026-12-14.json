@@ -657,16 +657,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Use Fake Ukrainian Dating App to Steal Android Photos and Hijack Windows PCs",
-    "summary": "<p>A fake Ukrainian dating and modelling service called “Ukrainian Queens” hides two different threats behind the same website. On Android, the app carries CamelSpy, spyware that can upload photos, contacts, and call records after users grant access. On Windows, an executable displays the same page while installing SilentLoop, a PowerShell backdoor that lets remote operators [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/fake-ukrainian-dating-app/\">Hackers Use Fake Ukrainian Dating App to Steal Android Photos and Hijack Windows PCs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/fake-ukrainian-dating-app/",
-    "published": "2026-12-14T17:57:30",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 961,
-    "also_covered_by": []
-  },
-  {
     "title": "Nigeria Immigration Data Breach Exposes 830,000 Passport Records, 400,000 Visa Applications",
     "summary": "<p><img alt=\"Nigeria Immigration Breach\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"626\" src=\"https://thecyberexpress.com/wp-content/uploads/Nigeria-Immigration-Breach.jpg\" title=\"Nigeria Immigration Data Breach Exposes 830,000 Passport Records, 400,000 Visa Applications 4\" width=\"992\" /></p><span>Nigeria is entering Detty December, its busiest travel season. This year, a Nigeria Immigration breach has travelers asking whether their personal details are safe. The data breach in Nigeria's immigration systems exposed passport and visa records, raising doubts about systems that process millions of passengers.</span><span> </span>\n\n<span>In 2025, Nigeria was </span><span>Africa's fourth-largest aviation market</span><span>, with more than 18.8 million domestic and international passengers.</span><span> </span>\n<h3><b><span>How the Nigeria Immigration Breach Was Uncovered</span></b><span> </span></h3>\n<span>Security researcher Eaton Zveare </span><a href=\"https://eaton-works.com/2026/12/10/god-mode-at-the-border/\" rel=\"nofollow noopener\" target=\"_blank\"><span>reported exploiting flaws</span></a><span> in immigration systems in Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka and Zambia. He said attackers could have seen sensitive <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> and, in some cases, changed visa decisions. Records of former world leaders and British royals appear to have been exposed. The BBC has not independently verified the documents.</span><span> </span>\n\n<span>Zveare says the Nigerian system gave him access to 830,000 international <a href=\"https://thecyberexpress.com/imigrasi-cyber-attack-bjorka-passport-records/\" rel=\"noopener\" target=\"_blank\">passport records</a> and over 400,000 visa applications, including those of Scandinavian royals, UK National Security Adviser Jonathan Powell and Indian Prime Minister Narendra Modi. He has not released the full set of records, and he reported the flaws to the countries before going public. He </span><a href=\"https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/\" rel=\"nofollow noopener\" target=\"_blank\"><span>told Wired</span></a><span> that in at least two cases, unauthorised actors had used the flaws before him.</span><span> </span>\n<h3><b><span>Official Response to the Data Breach at Nigerian Immigration Systems</span></b><span> </span></h3>\n<span>Interior Minister Olubunmi Tunji-Ojo said the problem was </span><a href=\"https://itv.com/news/2026-12-11/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents\" rel=\"nofollow noopener\" target=\"_blank\"><span>detected in 2025</span></a><span>, during upgrades and maintenance, and that some older systems were hosted outside government infrastructure. An AI-assisted Integrated Operations Centre, with Security and Network Operations Centres, began operating in March 2026. He told the BBC it has </span><a href=\"https://www.adomonline.com/nigeria-blocks-over-72-million-cyber-attacks-after-immigration-systems-breach/\" rel=\"nofollow noopener\" target=\"_blank\"><span>logged over 72 million attempted cyber incidents</span></a><span> since January and more than 1,000 direct attacks on its web addresses, none successful. \"There is no cause for alarm,\" he said.</span><span> </span>\n\n<span>Officials have not said how many records were exposed, whether anyone downloaded them or whether victims were notified.</span><span> </span>\n<h3><b><span>Should Affected Travelers Replace their Passports?</span></b><span> </span></h3>\n<span>Opinions differ. There is little evidence the data was leaked online, and none that it has aided organized <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/\" title=\"crime\">crime</a> or weakened border security in a country facing attacks from Boko Haram and Iswap.</span><span> </span>\n\n<span>Cybersecurity expert </span><a href=\"https://www.yahoo.com/news/world/articles/nigeria-passport-data-breach-could-035812098.html\" rel=\"nofollow noopener\" target=\"_blank\"><span>Israel Ulelu</span></a><span> disagrees with a relaxed approach. Once information is out there, especially on the public <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-internet/\" title=\"internet\">internet</a>, it's there for life,\" he said, adding that replacing the passport \"should be the first step. </span><span> </span>\n\n<span>Stolen names, birth dates, photos and passport numbers could help criminals impersonate holders or take out loans. He wants exposed records on a watch list and banks alerted, and calls the incident \"a failure of technology, human oversight and institutional accountability.\"</span><span> </span>\n\n<span>It is unclear whether Nigeria has issued guidance or a replacement process.</span><span> </span>\n<h3><b><span>Rebuilding Trust After the Nigeria Immigration Breach</span></b><span> </span></h3>\n<span>Professor Obadare Peter Adewale says the case should be treated as a possible breach of critical national infrastructure, with independent audits and notice to foreign governments. Expert Chinonso Okoye warns that fixing a flaw does not necessarily remove an intruder. Diplomacy expert Emmanuel Balogun says Nigeria must reassure foreign partners, because \"the political response is just as important as the technical response.\"</span><span> </span>\n\n<span style=\"color: #ff0000;\"><strong><i>Media Disclaimer: This report is based on internal and external research obtained through various means. The information provided is for reference purposes only, and users bear full responsibility for their reliance on it. The <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" title=\"Cyber\">Cyber</a> Express assumes no liability for the accuracy or consequences of using this information.</i> </strong></span>",
     "link": "https://thecyberexpress.com/nigeria-immigration-breach/",
@@ -754,16 +744,6 @@
     "source": "securityweek.com",
     "category": "Data Breach",
     "importance_score": 921,
-    "also_covered_by": []
-  },
-  {
-    "title": "Authorities Disrupt 300+ Servers and Domains Used by Akira Ransomware Operators",
-    "summary": "<p>Authorities arrested a suspected hosting provider in Romania and seized or disrupted more than 300 servers and domains used by the Akira ransomware group during a global operation on December 9, 2026. Europol and Eurojust announced the results on December 14, calling it the first broadly coordinated action against Akira. Authorities have linked the group [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/authorities-disrupt-300-servers/\">Authorities Disrupt 300+ Servers and Domains Used by Akira Ransomware Operators</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/authorities-disrupt-300-servers/",
-    "published": "2026-12-14T16:57:30",
-    "source": "cybersecuritynews.com",
-    "category": "Ransomware",
-    "importance_score": 907,
     "also_covered_by": []
   },
   {
@@ -1007,16 +987,6 @@
     "also_covered_by": []
   },
   {
-    "title": "AI Hulud Malware Targets Claude, Gemini and Cursor Through 400+ GitHub Repositories",
-    "summary": "<p>A credential-stealing campaign called AI Hulud reached more than 400 GitHub repositories across about 50 accounts by December 10, 2026. The operator used stolen GitHub tokens to plant malicious configuration files for Claude Code, Gemini CLI, Cursor and Visual Studio Code. Instead of asking developers to install a package, the campaign turned the act of [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-hulud-malware/\">AI Hulud Malware Targets Claude, Gemini and Cursor Through 400+ GitHub Repositories</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/ai-hulud-malware/",
-    "published": "2026-12-14T16:44:58",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 704,
-    "also_covered_by": []
-  },
-  {
     "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
     "summary": "How cybercriminals prepare for Black Friday: phishing, scams and malware targeting online shoppers and gamers, GTA VI- and wellness-related schemes, and fake sales spam.",
     "link": "https://securelist.com/black-friday-threat-report-2026/122061/",
@@ -1024,16 +994,6 @@
     "source": "securelist.com",
     "category": "Phishing / Scams",
     "importance_score": 704,
-    "also_covered_by": []
-  },
-  {
-    "title": "Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals",
-    "summary": "<p>A Chinese cyber espionage group known as StormBamboo hijacked a Nepal government email account and used it to send fake humanitarian appeals after deadly flooding in Nepal and Tibet. The messages asked recipients to help verify who had died or was still missing. But the link did not lead to casualty records. It downloaded an [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nepal-government-email/\">Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/nepal-government-email/",
-    "published": "2026-12-14T19:19:20",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 701,
     "also_covered_by": []
   },
   {
@@ -1114,26 +1074,6 @@
     "source": "gbhackers.com",
     "category": "Ransomware",
     "importance_score": 620,
-    "also_covered_by": []
-  },
-  {
-    "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
-    "summary": "<p>Hackers using an AI-powered hacking tool have broken into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office, by exploiting a critical flaw in Microsoft&#8217;s web server software. The wave of attacks began within hours of the flaw going public, which left many website owners [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/\">AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
-    "published": "2026-12-14T17:35:28",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
-    "importance_score": 608,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft 365 Outage Disrupts Teams, OneDrive and SharePoint Access",
-    "summary": "<p>Microsoft is currently investigating a network-level outage that disrupted access to SharePoint Online, OneDrive for Business, Microsoft Teams, and the Microsoft 365 admin center on Monday, December 14, 2026. The company has identified a networking issue in Western Europe and noted that most reports have originated from this region. Microsoft is tracking the disruption under [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-outage-2/\">Microsoft 365 Outage Disrupts Teams, OneDrive and SharePoint Access</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/microsoft-365-outage-2/",
-    "published": "2026-12-14T15:51:21",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 607,
     "also_covered_by": []
   },
   {
@@ -1457,16 +1397,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Sanctioned Cryptomus Builds Botnet-Like Network to Automatically Switch Payment Domains",
-    "summary": "<p>Cryptocurrency payment processor Cryptomus is rebranding as Enigmoss and rolling out software that lets merchants automatically switch payment domains if their existing checkout connection stops working. The change follows United Kingdom sanctions imposed on October 8, 2026, over payments benefiting the Russian government and its financial institutions. It means a domain suspension can take a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/sanctioned-cryptomus/\">Sanctioned Cryptomus Builds Botnet-Like Network to Automatically Switch Payment Domains</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/sanctioned-cryptomus/",
-    "published": "2026-12-14T13:02:20",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 466,
-    "also_covered_by": []
-  },
-  {
     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
     "summary": "<p>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/\">ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
@@ -1474,16 +1404,6 @@
     "source": "microsoft.com",
     "category": "Other",
     "importance_score": 464,
-    "also_covered_by": []
-  },
-  {
-    "title": "WhatsApp and Telegram Users Face Account Restrictions Under India’s New SIM Security Rules",
-    "summary": "<p>WhatsApp and Telegram users in India could face account restrictions from January 1, 2027, if their apps cannot verify the SIM tied to their registered mobile number. But that date is not a deadline for users to act or face an immediate logout. India’s Ministry of Communications says providers should check most existing accounts automatically [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/\">WhatsApp and Telegram Users Face Account Restrictions Under India&#8217;s New SIM Security Rules</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/",
-    "published": "2026-12-14T12:54:44",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 459,
     "also_covered_by": []
   },
   {
@@ -1507,16 +1427,6 @@
     "also_covered_by": []
   },
   {
-    "title": "AI Hackers Target Cloud Credentials Across 3 Companies as 240 Linked Domains Emerge",
-    "summary": "<p>An attacker used an autonomous AI agent to hunt for Amazon Bedrock credentials at Perplexity and two other companies, according to records recovered from an exposed server. A follow-up investigation mapped more than 240 similarly named domains that shared a hosting setup with two domains used in the campaign. The connection was through hosting: researchers [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-hackers/\">AI Hackers Target Cloud Credentials Across 3 Companies as 240 Linked Domains Emerge</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/ai-hackers/",
-    "published": "2026-12-14T15:34:08",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 453,
-    "also_covered_by": []
-  },
-  {
     "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
     "summary": "<p>The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.</p>\n<p>The post <a href=\"https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/\">British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
     "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
@@ -1524,16 +1434,6 @@
     "source": "securityweek.com",
     "category": "Other",
     "importance_score": 452,
-    "also_covered_by": []
-  },
-  {
-    "title": "AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days",
-    "summary": "<p>Hackers are using AI-powered security testing tools to steal large volumes of data and move on before investigators can fully trace the systems behind the attacks. In a December 14 report, Japan’s JPCERT/CC said some attack servers appeared to go inactive within two to three days. Several victims detected the intrusions within one or two [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/ai-cyberattack-warning/\">AI Cyberattack Warning as Hackers Steal Data and Rotate Infrastructure Within Days</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/ai-cyberattack-warning/",
-    "published": "2026-12-14T17:07:11",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 451,
     "also_covered_by": []
   },
   {
