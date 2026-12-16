@@ -1259,16 +1259,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
-    "summary": "A researcher has published a way for malicious iPhone and iPad apps to access other apps’ private data. Apple has not yet confirmed a fix.",
-    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
-    "published": "2026-12-16T15:20:08",
-    "source": "malwarebytes.com",
-    "category": "Policy / Law",
-    "importance_score": 484,
-    "also_covered_by": []
-  },
-  {
     "title": "Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files",
     "summary": "<p>GitLab issued emergency security updates to address a critical vulnerability that could permit attackers to execute malicious code when the platform processes a specially crafted image. This flaw, identified as CVE-2026-151084, impacts both the Community Edition and the Enterprise Edition of GitLab. The company strongly advised administrators of affected self-managed installations to upgrade their systems [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-gitlab-vulnerability-3/\">Critical GitLab Vulnerability Lets Hackers Execute Malicious Code via Crafted Image Files</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/critical-gitlab-vulnerability-3/",
@@ -2926,6 +2916,16 @@
     "source": "blogs.cisco.com",
     "category": "Ransomware",
     "importance_score": 36,
+    "also_covered_by": []
+  },
+  {
+    "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
+    "summary": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
+    "link": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+    "published": "2026-12-08T15:37:20",
+    "source": "malwarebytes.com",
+    "category": "Policy / Law",
+    "importance_score": 35,
     "also_covered_by": []
   },
   {
