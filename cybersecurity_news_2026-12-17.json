@@ -247,16 +247,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
-    "summary": "<p>Hackers exploited a critical zero-day flaw in Barracuda Email Security Gateway appliances to gain full control of devices, plant malicious files, and delete log entries. Barracuda disclosed the vulnerability, tracked as CVE-2026-151754, on December 16, 2026. The company said the attacks affected a limited number of appliances. However, it did not disclose an exact count [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/barracuda-email-security-0-day/\">Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/barracuda-email-security-0-day/",
-    "published": "2026-12-17T09:42:48",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1661,
-    "also_covered_by": []
-  },
-  {
     "title": "Bought a Trezor Wallet in 2021? Your Address May Have Just Leaked",
     "summary": "<p><img alt=\"Trezor data breach\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"941\" src=\"https://thecyberexpress.com/wp-content/uploads/Cybersecurity-Alert-Still-Life.webp\" title=\"Bought a Trezor Wallet in 2021? Your Address May Have Just Leaked 5\" width=\"1672\" /></p>Trezor data breach numbers have jumped sharply. What started as a leak of about 27,000 orders has grown after Trezor's shipping partner, Skladon, confirmed on 9 and 13 December that more customer data was exposed.\n\nAnother 114,133 customers are now affected, and most of them ordered years ago. Their details were supposed to have been deleted.\n\nTrezor, which makes hardware <a href=\"https://thecyberexpress.com/tools-to-prevent-breaches-in-e-wallets/\" rel=\"noopener\" target=\"_blank\">crypto wallets</a>, says its own systems were not compromised and customer devices are secure.\n<h2><strong>How the Trezor Data Breach Started</strong></h2>\nOn 15 November, Skladon <a href=\"https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon\" rel=\"nofollow noopener\" target=\"_blank\">told</a> Trezor about unauthorised access to its systems that held Trezor customer shipping data. The breach itself happened on 7 November.\n\nTrezor believes the attacker exported <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> for about 27,000 orders placed between 9 August and 7 November 2026. The exposed details included full names, phone numbers, delivery addresses, email addresses, and order details such as the product bought and its price.\n<h2><strong>The Breach Got Bigger in December</strong></h2>\nSkladon's latest confirmations added two more sets of data, covering 114,133 customers in total:\n<ul>\n \t<li>10,169 customers who ordered between 8 November and 4 December 2026</li>\n \t<li>103,964 older orders, mostly from 2021, that Skladon had not anonymised</li>\n</ul>\nBoth groups had the same details exposed: name, phone number, delivery address, email address and order details.\n\nThe older orders are the more troubling part. Trezor says its policy required that data to be deleted or anonymised. \"We are very disappointed that it was not,\" the company said.\n<h2><strong>Anonymous Pickup Worked as Intended</strong></h2>\nTrezor also notified 7,161 customers who had chosen Anonymous Pickup, which lets buyers collect orders from a parcel locker or pickup point instead of having them sent home.\n\nFor these customers, home addresses and phone numbers were never part of the data, and for most, neither were their real names. What leaked was the name they ordered under, their email address and order details.\n\nIn Germany, the Discreet Pickup service requires a real name to ship, so real names were exposed there, but not home addresses or phone numbers.\n<h2><strong>Why This Breach Is a Physical Risk, Not Just a Digital One</strong></h2>\nA leak like this is worse than a typical shipping breach. The data shows who bought a crypto wallet, what they paid and where they live.\n\nTrezor is warning customers about <a href=\"https://thecyberexpress.com/uae-phishing-emails-cyberattacks/\" rel=\"noopener\" target=\"_blank\">phishing</a> by phone, text, email and even post. Scammers may quote real order details to sound genuine, and some customers have already reported <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-scam-tips-for-safety/\" title=\"scam\">scam</a> calls. The company also flagged risks to customers' physical <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/\" title=\"security\">security</a> and urged anyone who feels threatened to contact local police first.\n\nIts most important warning: never share your wallet backup. Trezor says no one from the company will ever cold-call you or ask for it, and it should only ever be entered on a Trezor device. No wallet backups, PINs or passphrases were part of the leak, and neither Trezor nor Skladon holds them.\n<h2><strong>What Trezor Is Changing</strong></h2>\nTrezor has cut how long Skladon keeps order data, from 90 days to 24 hours after a customer receives their order. Skladon has also added new security measures with Trezor's security team.\n\nOther changes include:\n<ul>\n \t<li>Anonymous Pickup is now available in 18 European countries, with a US launch in the works.</li>\n \t<li>Trezor is working to reduce its own data retention from 90 days to 45, and lower over time.</li>\n \t<li>It has informed the data protection authority and is reviewing the security requirements it places on third-party partners.</li>\n</ul>\nThe company acknowledged this is not the first time customer contact details have been exposed through one of its partners. \"We're sorry this has happened,\" it said.\n\nSkladon's investigation is ongoing. Trezor has not said how the attacker got in, who was behind it, or whether more data could still surface.\n\n<span style=\"color: #ff0000;\"><strong><i>Media Disclaimer: This report is based on internal and external research obtained through various means. The information provided is for reference purposes only, and users bear full responsibility for their reliance on it. The <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" style=\"color: #ff0000;\" title=\"Cyber\">Cyber</a> Express assumes no liability for the accuracy or consequences of using this information.</i> </strong></span>",
     "link": "https://thecyberexpress.com/trezor-data-breach-widens/",
@@ -469,16 +459,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
-    "summary": "<p>Google says five security researchers and research groups used Gemini Titanium, its new cybersecurity AI model, to find and report more than 100 zero-day vulnerabilities in 48 hours. The flaws affected systems Google described as critical across the internet. The company announced the results on December 16, 2026, and said all findings were going through [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/\">Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/gemini-titanium-uncover-100-zero-day/",
-    "published": "2026-12-17T08:01:24",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1206,
-    "also_covered_by": []
-  },
-  {
     "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "summary": "<p>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/\">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
     "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
@@ -506,16 +486,6 @@
     "source": "recordedfuture.com",
     "category": "Ransomware",
     "importance_score": 1200,
-    "also_covered_by": []
-  },
-  {
-    "title": "Hackers Use ARTEX AI to Hunt for Security Flaws in Corporate Networks",
-    "summary": "<p>Hackers used ARTEX, an AI-powered security testing framework, to map a victim’s internet-facing infrastructure in an incident tied to the Inception extortion operation. The December 15 disclosure links the tool to a group better known for phone-based phishing and fake corporate login pages. Investigators confirmed reconnaissance, the process of gathering information about a target, but [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-use-artex-ai-2/\">Hackers Use ARTEX AI to Hunt for Security Flaws in Corporate Networks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/hackers-use-artex-ai-2/",
-    "published": "2026-12-17T07:35:27",
-    "source": "cybersecuritynews.com",
-    "category": "Phishing / Scams",
-    "importance_score": 1160,
     "also_covered_by": []
   },
   {
@@ -566,26 +536,6 @@
     "source": "thehackernews.com",
     "category": "Vulnerability",
     "importance_score": 1097,
-    "also_covered_by": []
-  },
-  {
-    "title": "CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More",
-    "summary": "<p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added 22 security flaws to its Known Exploited Vulnerabilities (KEV) Catalog on December 16, 2026, after finding evidence that attackers had used them in real attacks. The update covers Cisco Secure Firewall, Fortinet FortiWeb, Microsoft Windows, and products from Apple, Apache, Veeam, SAP, and others. Some flaws [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/\">CISA Warns Hackers Are Actively Exploiting 22 Security Flaws in Cisco, Fortinet, Microsoft and More</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/cisa-warns-exploiting-22-security-flaws/",
-    "published": "2026-12-17T10:08:37",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
-    "importance_score": 1070,
-    "also_covered_by": []
-  },
-  {
-    "title": "10 Leading Open-Source SOAR Tools for 2027: Power Rankings",
-    "summary": "<p>Commercial SOAR is powerful and, often, expensive. For teams that have the engineering talent and would rather own their automation than rent it, open-source SOAR is a genuine alternative you get transparency, control, no license fees, and the freedom to build response logic exactly as your environment demands. The 2027 open-source landscape spans purpose-built security [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/10-leading-open-source-soar-tools-for-2027-power-rankings/\">10 Leading Open-Source SOAR Tools for 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/10-leading-open-source-soar-tools-for-2027-power-rankings/",
-    "published": "2026-12-17T06:57:42",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1062,
     "also_covered_by": []
   },
   {
@@ -666,16 +616,6 @@
     "source": "securityweek.com",
     "category": "Data Breach",
     "importance_score": 929,
-    "also_covered_by": []
-  },
-  {
-    "title": "Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks",
-    "summary": "<p>The Emperador ransomware gang demanded $10 million in Bitcoin from a Belgian beverage company, threatening to publish 3.9 GB of data it claimed to have stolen. The October 25, 2026, leak-site post included sample files and marked the full archive “To Publish.” The listing documents the demand, but it does not establish that the victim’s [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/emperador-ransomware-gang/\">Emperador Ransomware Gang Demands $10 Million, Threatens Victims With Stolen Data Leaks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/emperador-ransomware-gang/",
-    "published": "2026-12-17T09:30:05",
-    "source": "cybersecuritynews.com",
-    "category": "Ransomware",
-    "importance_score": 903,
     "also_covered_by": []
   },
   {
@@ -969,16 +909,6 @@
     "also_covered_by": []
   },
   {
-    "title": "AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw",
-    "summary": "<p>Hackers infiltrated the U.S. Department of Justice&#8217;s emergency alert system amid a series of AI-assisted attacks on government servers utilizing Microsoft web software. Forbes reported on December 16 that the attackers accessed databases containing government employees’ phone numbers and text communications. The Justice Department said the attack affected a legacy system it was already retiring. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/us-justice-department-alert-system-breach/\">AI-Powered Hackers Breach US Justice Department Emergency Alert System Via Microsoft IIS Flaw</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/us-justice-department-alert-system-breach/",
-    "published": "2026-12-17T09:15:25",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
-    "importance_score": 625,
-    "also_covered_by": []
-  },
-  {
     "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
     "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
     "link": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
@@ -986,36 +916,6 @@
     "source": "infosecurity-magazine.com",
     "category": "Ransomware",
     "importance_score": 625,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft Admits that the Windows 11 Emergency Security Update KB5143579 Fails to Install on Some PCs",
-    "summary": "<p>Microsoft confirmed that the emergency Windows 11 update KB5143579 may download successfully but fail at 99% with error 0x800f081f on some PCs. Microsoft added the problem to its official release notes on December 14, 2026. The company is still investigating and has not published a fix or workaround. Microsoft released KB5143579 on December 10, outside [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/windows-11-emergency-security-update-fails/\">Microsoft Admits that the Windows 11 Emergency Security Update KB5143579 Fails to Install on Some PCs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/windows-11-emergency-security-update-fails/",
-    "published": "2026-12-17T09:50:07",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 615,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft 365 Outage Disrupts Teams and OneDrive Sign-Ins For Users Across Multiple Countries",
-    "summary": "<p>Microsoft is investigating a Microsoft 365 outage that prevented some users in Europe from signing in to or opening multiple applications on December 17, 2026. Microsoft Teams and OneDrive were among the affected services. Users could encounter repeated sign-in prompts or HTTP 503 errors. Microsoft logged the problem as MO1596765 and classified it as a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/\">Microsoft 365 Outage Disrupts Teams and OneDrive Sign-Ins For Users Across Multiple Countries</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/microsoft-365-outage-disrupts-teams/",
-    "published": "2026-12-17T10:43:56",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 611,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft to Phase Out Password-Based SMTP AUTH by Default in Exchange Online",
-    "summary": "<p>Microsoft will begin disabling Basic Authentication by default for SMTP AUTH in Exchange Online toward the end of January 2027. In a December 16 reminder, the Microsoft 365 Messaging Team said the change will roll out gradually rather than reaching every organization at once. Printers, scanners, scripts, and business apps that still send mail using [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-exchange-to-disable-smtp-auth/\">Microsoft to Phase Out Password-Based SMTP AUTH by Default in Exchange Online</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/microsoft-exchange-to-disable-smtp-auth/",
-    "published": "2026-12-17T10:17:37",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 607,
     "also_covered_by": []
   },
   {
@@ -1355,16 +1255,6 @@
     "published": "2026-12-16T16:56:17",
     "source": "thehackernews.com",
     "category": "Other",
-    "importance_score": 438,
-    "also_covered_by": []
-  },
-  {
-    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "published": "2026-12-16T11:24:34",
-    "source": "thehackernews.com",
-    "category": "Vulnerability",
     "importance_score": 438,
     "also_covered_by": []
   },
@@ -1906,6 +1796,16 @@
     "source": "malwarebytes.com",
     "category": "Policy / Law",
     "importance_score": 276,
+    "also_covered_by": []
+  },
+  {
+    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.\n\nThe vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.\n\n\"This release addresses the security issue CVE-2026-151084, a vulnerability",
+    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "published": "2026-12-16T11:24:34",
+    "source": "thehackernews.com",
+    "category": "Vulnerability",
+    "importance_score": 273,
     "also_covered_by": []
   },
   {
