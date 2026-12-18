@@ -1,10 +1,10 @@
 CYBERBRIEF • DAILY THREAT INTELLIGENCE
-Generated: Friday, December 18, 2026 - 10:54 UTC
+Generated: Friday, December 18, 2026 - 10:55 UTC
 ================================================================================
 
 Total topics: 327    •    Scanned raw articles: 334
 Severity breakdown:
-  CRITICAL: 18  |  HIGH: 10  |  MEDIUM: 46  |  LOW: 253
+  CRITICAL: 18  |  HIGH: 10  |  MEDIUM: 47  |  LOW: 252
 
 Top 7 active threats:
 

@@ -387,6 +387,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Candiru-Linked BADFRIEND Zero-Click Exploit Targets WeChat Users on Android",
+    "summary": "<p>The Citizen Lab has disclosed BADFRIEND, a zero-click exploit researchers believe mercenary spyware vendor Candiru developed to target WeChat users on Android. The exploit abused the app’s friend request feature to run attacker-controlled code with WeChat’s full privileges. A target did not need to accept the request, tap a link, or open an attachment. Under [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/candiru-linked-badfriend-zero-click-exploit-targets-wechat/\">Candiru-Linked BADFRIEND Zero-Click Exploit Targets WeChat Users on Android</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/candiru-linked-badfriend-zero-click-exploit-targets-wechat/",
+    "published": "2026-12-18T05:15:14",
+    "source": "gbhackers.com",
+    "category": "Vulnerability",
+    "importance_score": 1322,
+    "also_covered_by": []
+  },
+  {
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "summary": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -504,6 +514,16 @@
     "source": "gbhackers.com",
     "category": "Ransomware",
     "importance_score": 1078,
+    "also_covered_by": []
+  },
+  {
+    "title": "PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws",
+    "summary": "<p>PHP released security updates on December 17, 2026, to fix two critical memory corruption vulnerabilities that could lead to remote code execution. CVE-2026-150630 affects PHP running as an Apache module, while CVE-2026-150691 affects deployments that enable the OPcache just-in-time compiler and share an OPcache instance across processes. The official PHP release announcement confirms five fixed [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/php-security-update/\">PHP Security Update Addresses Critical Remote Code Execution and SQL Injection Flaws</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/php-security-update/",
+    "published": "2026-12-18T05:39:49",
+    "source": "gbhackers.com",
+    "category": "Vulnerability",
+    "importance_score": 1074,
     "also_covered_by": []
   },
   {
@@ -644,16 +664,6 @@
     "source": "thehackernews.com",
     "category": "Vulnerability",
     "importance_score": 932,
-    "also_covered_by": []
-  },
-  {
-    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-    "summary": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-    "published": "2026-12-17T10:54:33",
-    "source": "securityweek.com",
-    "category": "Data Breach",
-    "importance_score": 929,
     "also_covered_by": []
   },
   {
@@ -814,6 +824,16 @@
     "source": "microsoft.com",
     "category": "Vulnerability",
     "importance_score": 777,
+    "also_covered_by": []
+  },
+  {
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "summary": "<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>\n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+    "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "published": "2026-12-17T10:54:33",
+    "source": "securityweek.com",
+    "category": "Data Breach",
+    "importance_score": 764,
     "also_covered_by": []
   },
   {
@@ -1014,16 +1034,6 @@
     "source": "infosecurity-magazine.com",
     "category": "Ransomware",
     "importance_score": 625,
-    "also_covered_by": []
-  },
-  {
-    "title": "Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code",
-    "summary": "<p>Broadcom released security updates on December 17, 2026, to address 13 privately reported vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory, VMSA-2026-0012, is rated Critical, with CVSS v3 scores ranging from 4.4 to 9.3. Three flaws reach 9.3 and could allow attackers who already control an affected virtual machine to execute [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-vmware-vulnerabilities/\">Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/critical-vmware-vulnerabilities/",
-    "published": "2026-12-18T09:38:20",
-    "source": "gbhackers.com",
-    "category": "Policy / Law",
-    "importance_score": 624,
     "also_covered_by": []
   },
   {
@@ -1323,16 +1333,6 @@
     "published": "2026-12-17T10:00:00",
     "source": "bleepingcomputer.com",
     "category": "Phishing / Scams",
-    "importance_score": 481,
-    "also_covered_by": []
-  },
-  {
-    "title": "Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code",
-    "summary": "<p>ServiceNow has patched a critical vulnerability in its AI Platform that allows unauthenticated attackers to bypass script sandbox restrictions and execute arbitrary code on an affected instance. The flaw, tracked as CVE-2026-138442, was disclosed on December 17, 2026, alongside two separate vulnerabilities affecting access control and browser-side script execution. Critical ServiceNow Flaw ServiceNow detected limited [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/critical-servicenow-flaw/\">Critical ServiceNow Flaw Allows Hackers to Escape Sandbox and Execute Malicious Code</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/critical-servicenow-flaw/",
-    "published": "2026-12-18T09:30:22",
-    "source": "gbhackers.com",
-    "category": "Vulnerability",
     "importance_score": 481,
     "also_covered_by": []
   },
