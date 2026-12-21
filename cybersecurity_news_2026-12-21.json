@@ -477,16 +477,6 @@
     "also_covered_by": []
   },
   {
-    "title": "GitHub Reveals Massive Surge in Open-Source Vulnerability Reporting",
-    "summary": "<p>Security researchers submitted 85,520 private vulnerability reports on GitHub between January and August 2026, 8.4 times the 10,147 reports filed in all of 2025. Maintainers made more triage decisions in those eight months than in any previous full year, but submissions grew faster. By the end of August, 40,440 reports were awaiting review, up from [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/github-open-source-vulnerability-reporting/\">GitHub Reveals Massive Surge in Open-Source Vulnerability Reporting</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/github-open-source-vulnerability-reporting/",
-    "published": "2026-12-21T11:37:31",
-    "source": "gbhackers.com",
-    "category": "Vulnerability",
-    "importance_score": 1064,
-    "also_covered_by": []
-  },
-  {
     "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
     "summary": "<p>A Quantum CatDV Server zero-day was exploited to create unauthorized administrator accounts and access a customer&#8217;s media management system. Quantum confirmed the incident involved a customer running CatDV Server 10.8.0. The fix is version 10.8.1 or later, but customers also need to check whether anyone created administrator accounts before the update. In its December 2026 [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/\">Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
     "link": "https://cybersecuritynews.com/quantum-catdv-zero-day-exploited/",
@@ -864,16 +854,6 @@
     "source": "cybersecuritynews.com",
     "category": "AI & Security",
     "importance_score": 718,
-    "also_covered_by": []
-  },
-  {
-    "title": "LawfulRAT Malware Lets Hackers Secretly Control Macs and Hijack Logged-In Accounts",
-    "summary": "<p>A newly documented macOS remote access trojan, LawfulRAT, combines a full infostealer with live, hidden control of an infected Mac. The name comes from an encrypted label in which the developers call their remote control feature a &#8220;lawful support session.&#8221; Jamf says nothing else in the sample supports that description. The sample is a 3.2 [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/lawfulrat-malware-attack-2/\">LawfulRAT Malware Lets Hackers Secretly Control Macs and Hijack Logged-In Accounts</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/lawfulrat-malware-attack-2/",
-    "published": "2026-12-21T11:50:49",
-    "source": "gbhackers.com",
-    "category": "Ransomware",
-    "importance_score": 714,
     "also_covered_by": []
   },
   {
@@ -1259,6 +1239,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Eurostar Hacked via Third-Party Supplier, Exposing Passengers to Data Theft Risks",
+    "summary": "<p>Eurostar has confirmed a security incident involving a supplier’s software application that may have exposed passengers’ personal information and booking details. The high-speed rail operator disclosed the incident on December 20, 2026, three days after it occurred. A company spokesperson told that no customer payment information, passport details or passwords were compromised. Eurostar Hacked According [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/eurostar-hacked-via-third-party-supplier/\">Eurostar Hacked via Third-Party Supplier, Exposing Passengers to Data Theft Risks</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/eurostar-hacked-via-third-party-supplier/",
+    "published": "2026-12-21T05:35:00",
+    "source": "gbhackers.com",
+    "category": "Other",
+    "importance_score": 481,
+    "also_covered_by": []
+  },
+  {
     "title": "Inside the AI deepfake tool that turns your photos into nudes",
     "summary": "Scammers and extortionists are using AI tools on the dark web to create fake nudes and pornographic videos from a single photo.",
     "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
@@ -1326,6 +1316,16 @@
     "source": "microsoft.com",
     "category": "Other",
     "importance_score": 464,
+    "also_covered_by": []
+  },
+  {
+    "title": "Hackers Conceal Windows RAT in npm SVG Image to Steal Passwords and Crypto Wallets.",
+    "summary": "<p>A new npm account published a three-package kit on 18 December 2026 that hides a signed Windows installer inside an SVG logo. The kit delivers a commercial remote access trojan that steals browser credentials, Discord accounts and cryptocurrency wallets. The package raster-svg ships a 256 × 256 logo of 734 bytes plus an 86 MB [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/malicious-npm-svg-image/\">Hackers Conceal Windows RAT in npm SVG Image to Steal Passwords and Crypto Wallets.</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/malicious-npm-svg-image/",
+    "published": "2026-12-21T05:19:30",
+    "source": "gbhackers.com",
+    "category": "Other",
+    "importance_score": 457,
     "also_covered_by": []
   },
   {
