@@ -547,16 +547,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-    "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-    "published": "2026-12-21T12:21:36",
-    "source": "thehackernews.com",
-    "category": "Ransomware",
-    "importance_score": 1098,
-    "also_covered_by": []
-  },
-  {
     "title": "Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics",
     "summary": "<p>Pre-deployment security testing of enterprise AI systems is exposing a growing blind spot: an AI agent can return a policy-compliant chat reply while quietly leaking secrets or executing unauthorized actions in the background. Two representative pre-release evaluation scenarios show how conventional text-based checks miss runtime failures. In the first, testers sent a cross-border e-commerce post-sales [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/\">Open-Source Toolkit AIBeat Tackles AI Agent Runtime Risks With Sandbox Command and File Forensics</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
     "link": "https://cybersecuritynews.com/open-source-toolkit-aibeat-tackles-ai-agent-runtime-risks-with-sandbox-command-and-file-forensics/",
@@ -653,6 +643,16 @@
     "published": "2026-12-22T07:33:08",
     "source": "thehackernews.com",
     "category": "Other",
+    "importance_score": 933,
+    "also_covered_by": []
+  },
+  {
+    "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+    "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "published": "2026-12-21T12:21:36",
+    "source": "thehackernews.com",
+    "category": "Ransomware",
     "importance_score": 933,
     "also_covered_by": []
   },
@@ -1647,6 +1647,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "published": "2026-12-22T12:17:34",
+    "source": "bleepingcomputer.com",
+    "category": "Other",
+    "importance_score": 378,
+    "also_covered_by": []
+  },
+  {
     "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
     "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -2014,16 +2024,6 @@
     "source": "bleepingcomputer.com",
     "category": "Other",
     "importance_score": 221,
-    "also_covered_by": []
-  },
-  {
-    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-    "published": "2026-12-19T15:17:34",
-    "source": "bleepingcomputer.com",
-    "category": "Other",
-    "importance_score": 205,
     "also_covered_by": []
   },
   {
