@@ -227,26 +227,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login",
-    "summary": "<p>ServiceNow confirmed that attackers exploited a critical vulnerability in its AI Platform before the company fixed it. The vulnerability, tracked as CVE-2026-138442, lets an attacker run code on an affected ServiceNow instance without signing in. The company disclosed the issue on December 17, 2026, and said it detected limited exploitation and directly notified customers it [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/servicenow-ai-zero-day/\">Hackers Exploit ServiceNow AI 0-Day to Execute Malicious Code Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/servicenow-ai-zero-day/",
-    "published": "2026-12-23T11:25:13",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1659,
-    "also_covered_by": []
-  },
-  {
-    "title": "Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances",
-    "summary": "<p>Trellix has confirmed that hackers exploited a zero-day vulnerability in its HX security appliances before a fix was available. The company said the flaw could let an attacker take control of an internet-facing appliance without logging in. Trellix confirmed the attacks on December 5, 2026, after reports from a small number of customers. It is [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/\">Trellix Confirms Hackers Exploiting 0-Day Vulnerability in HX Security Appliances</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/trellix-hx-zero-day-vulnerability/",
-    "published": "2026-12-23T08:06:30",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1655,
-    "also_covered_by": []
-  },
-  {
     "title": "IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack",
     "summary": "<p><img alt=\"IKEA data breach\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"624\" src=\"https://thecyberexpress.com/wp-content/uploads/IKEA-data-breach.jpg\" title=\"IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack 1\" width=\"991\" /></p><span>The latest IKEA data breach has exposed personal information belonging to some customers who reviewed the retailer's products. The cyberattack did not hit IKEA's online store. It struck an outside provider that manages customer ratings and reviews.</span><span> </span>\n\n<span>In a notice to IKEA Family members dated December 19, 2026, the company said <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> held in the provider's systems had been accessed without authorization and copied. IKEA said the incident affects \"only a limited number of our customers,\" but that it was telling all members in the interest of transparency.</span><span> </span>\n\n<span>The notice does not name the provider. Ingka Group, however, identifies it as Yotpo, which alerted its clients on December 10. Ingka acknowledged an incident on December 16 and confirmed the breach a day later.</span><span> </span>\n<h3><b><span>What the IKEA Data Breach Exposed</span></b><span> </span></h3>\n<span>People who submitted a product review in 2024 or earlier may be affected. Based on the information available so far, the data may include:</span><span> </span>\n<ul>\n \t<li><span>The name or nickname used for the review</span><span> </span></li>\n \t<li><span>Email address</span><span> </span></li>\n \t<li><span>Information about the product reviewed</span><span> </span></li>\n</ul>\n<h3><b><span>How IKEA Is Responding to the Cyberattack</span></b><span> </span></h3>\n<span>According to <a href=\"https://www.ikea.com/fi/en/customer-service/personal-data-breach-involving-a-service-provider-managing-ikea-product-reviews-pubac5a45e0/\" rel=\"nofollow noopener\" target=\"_blank\">IKEA</a>, the provider has contained the breach and added security measures. Internal and external <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-cybersecurity/\" title=\"cybersecurity\">cybersecurity</a> experts are assisting with the ongoing investigation.</span><span> </span>\n\n<span>IKEA is working with the provider to establish further details, and the breach has been reported to the relevant authorities. The company apologized for the incident and said protecting personal data remains of utmost importance.</span><span> </span>\n<h3><b><span>What Customers Should Do</span></b><span> </span></h3>\n<span>IKEA says no immediate action is needed, but recommends some precautions:</span><span> </span>\n<ul>\n \t<li><span>Be wary of unexpected or suspicious emails.</span><span> </span></li>\n \t<li><span>Avoid unfamiliar links, and share personal information only when certain of the recipient's identity.</span><span> </span></li>\n \t<li><span>Do not click links or open attachments in unexpected messages about an IKEA order, refund, warranty, or delivery.</span><span> </span></li>\n</ul>\n<h3><b><span>Not the First Data Breach at IKEA</span></b><span> </span></h3>\n<span>An earlier <a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-a-data-breach/\" rel=\"noopener\" target=\"_blank\" title=\"data breach\">data breach</a> at IKEA came to light in Canada in 2022. Details of about 95,000 customers surfaced in an employee's generic database search between March 1 and 3.</span><span> </span>\n\n<span>In November 2021, a reply-chain <a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-phishing/\" rel=\"noopener\" target=\"_blank\" title=\"phishing\">phishing</a> campaign went after employee mailboxes. A year later, the Vice Society <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-ransomware-how-it-work/\" title=\"ransomware\">ransomware</a> gang listed IKEA's Kuwait and Morocco franchises on its leak site.</span><span> </span>\n\n<a href=\"https://thecyberexpress.com/cyber-toufan-ikea-israel-data-breach-400k/\" rel=\"noopener\" target=\"_blank\"><span>The Cyber Express reported</span></a><span> on another claim on November 22, 2023. A group called <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" title=\"Cyber\">Cyber</a> Toufan said it had leaked names, emails, phone numbers, and password hashes of more than 400,000 IKEA Israel users. The publication could not verify the claim at the time and was awaiting a response.</span><span> </span>\n\n<span>More recently, Lapsus$ claimed to have taken 180GB of internal IKEA data, a claim reported in June 2026. IKEA had not publicly confirmed it when the claim was reported.</span><span> </span>",
     "link": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
@@ -637,16 +617,6 @@
     "also_covered_by": []
   },
   {
-    "title": "The Best WAF for Indian Businesses in 2027: Power Rankings",
-    "summary": "<p>India’s web-security market has its own character. A fast-digitising economy has put more applications online than ever fintech, e-commerce, SaaS, government services while CERT-In’s reporting expectations and the DPDP Act’s data-protection duties raise the stakes for getting application security right. Layer on a cost-aware, SMB-heavy buyer base, data-residency sensitivities, and a reliance on local channel [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/waf-solutions-in-india/\">The Best WAF for Indian Businesses in 2027: Power Rankings</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/waf-solutions-in-india/",
-    "published": "2026-12-23T07:48:35",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1063,
-    "also_covered_by": []
-  },
-  {
     "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
     "summary": "<p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/\">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -964,16 +934,6 @@
     "source": "unit42.paloaltonetworks.com",
     "category": "Other",
     "importance_score": 758,
-    "also_covered_by": []
-  },
-  {
-    "title": "Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI",
-    "summary": "<p>A Russian-speaking operator hijacked download links on five gaming and software websites, turning familiar download buttons into delivery points for Windows malware. The campaign affected Vimm’s Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World. Instead of building lookalike sites, the operator changed what visitors received from sites they already knew. On Vimm’s Lair, some downloads kept the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/game-download-sites/\">Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/game-download-sites/",
-    "published": "2026-12-23T10:56:04",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 716,
     "also_covered_by": []
   },
   {
@@ -1387,16 +1347,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites",
-    "summary": "<p>Cloudflare is warning that attackers are using AI tools to target staging, development, test and quality assurance sites that lack the protections of production systems. These environments may sit outside normal monitoring and patching routines, yet still hold production code, working credentials or copies of customer data. In one incident, an attacker who failed to [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/\">Cloudflare Warns AI-Powered Attacks Are Targeting Staging, Development and Test Sites</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/cloudflare-warns-ai-powered-attacks/",
-    "published": "2026-12-23T08:23:36",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 462,
-    "also_covered_by": []
-  },
-  {
     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
     "summary": "<p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p>\n<p>The post <a href=\"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/\">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
     "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
@@ -1404,46 +1354,6 @@
     "source": "securityweek.com",
     "category": "Other",
     "importance_score": 458,
-    "also_covered_by": []
-  },
-  {
-    "title": "Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist",
-    "summary": "<p>Hackers broke into French banking group Crédit Mutuel Arkéa through an outside IT services provider. They diverted funds in early November, according to French business daily Les Echos. The Paris public prosecutor’s office told Reuters it had given the newspaper a €220 million estimate, but stressed the figure was preliminary. It is more than twice [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/\">Hackers Breach Crédit Mutuel Arkéa Through IT Provider in €220 Million Cyber Heist</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/credit-mutuel-arkea-cyber-heist/",
-    "published": "2026-12-23T09:25:08",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 456,
-    "also_covered_by": []
-  },
-  {
-    "title": "Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line",
-    "summary": "<p>An operator using the AI-powered ARTEX framework tracked credential collection much like a production line. A progress script checked how many tasks were running, how many findings had arrived in the past hour, and how many credentials the system had collected. Other files showed the operator loading targets and adjusting worker capacity across three virtual [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/artex-credential-theft/\">Hackers Turn AI-Powered ARTEX Into a Credential Theft Assembly Line</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/artex-credential-theft/",
-    "published": "2026-12-23T08:49:57",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 453,
-    "also_covered_by": []
-  },
-  {
-    "title": "Meta’s Muse AI on WhatsApp Can Access Other People’s Private Emails",
-    "summary": "<p>Meta’s Muse AI can read private emails that friends, relatives, and colleagues send to someone who connects their inbox to the assistant. The senders do not need to use Muse themselves. That is the central finding of a December 22 review by Dutch consumer group Consumentenbond, which recommends avoiding the tool for now. The review [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/\">Meta&#8217;s Muse AI on WhatsApp Can Access Other People&#8217;s Private Emails</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/meta-muse-ai-on-whatsapp-privacy/",
-    "published": "2026-12-23T08:10:58",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 451,
-    "also_covered_by": []
-  },
-  {
-    "title": "OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password",
-    "summary": "<p>OpenWrt has fixed a critical flaw that could let someone take full control of a vulnerable router without knowing its administrator password. The attacker must be able to reach the router’s web management service, but does not need an account or help from a logged-in user. The fix is available in OpenWrt 25.12.7 and later. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/openwrt-router-vulnerability/\">OpenWrt Router Flaw Could Let Anyone on Your Network Gain Root Access Without a Password</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/openwrt-router-vulnerability/",
-    "published": "2026-12-23T11:17:29",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 450,
     "also_covered_by": []
   },
   {
@@ -1473,16 +1383,6 @@
     "published": "2026-12-22T12:18:55",
     "source": "securityweek.com",
     "category": "Other",
-    "importance_score": 443,
-    "also_covered_by": []
-  },
-  {
-    "title": "DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate",
-    "summary": "<p>A flaw in the way some DNS resolvers check and reuse signed records can make a fake website address look legitimate to software that trusts DNS validation. In laboratory tests, three widely used resolvers returned a forged IP address for a name that did not exist and marked the reply as authenticated. A fourth resolver [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/dns-security-flaws/\">DNS Security Flaws Let Hackers Make Fake Website Addresses Look Legitimate</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/dns-security-flaws/",
-    "published": "2026-12-23T11:53:27",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
     "importance_score": 443,
     "also_covered_by": []
   },
