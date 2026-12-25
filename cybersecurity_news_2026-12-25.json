@@ -257,16 +257,6 @@
     "also_covered_by": []
   },
   {
-    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
-    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "published": "2026-12-16T03:00:29",
-    "source": "krebsonsecurity.com",
-    "category": "Data Breach",
-    "importance_score": 1404,
-    "also_covered_by": []
-  },
-  {
     "title": "The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums",
     "summary": "<p><img alt=\"ShinyHunters Indictment Alleges\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"941\" src=\"https://thecyberexpress.com/wp-content/uploads/ShinyHunters-Indictment-Alleges.webp\" title=\"The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums 7\" width=\"1672\" /></p>ShinyHunters has been one of the best-known names in cybercrime for years. Now US prosecutors say they know who was behind it.\n\nAn indictment unsealed in federal court in Washington state names two French men, Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, as members of the group.\n\nProsecutors also accuse them of running <a href=\"https://thecyberexpress.com/breachforums-seized-by-fbi-salesforce-threats/\" rel=\"noopener\" target=\"_blank\">BreachForums</a>, which grew into one of the largest English-language <a href=\"https://thecyberexpress.com/blacklotus-uefi-bootkit-hacking-forums/\" rel=\"noopener\" target=\"_blank\">hacking forums</a> in the world.\n\nBoth men were arrested in France in 2025 and are being prosecuted there.\n<h2><strong>What the ShinyHunters Indictment Alleges</strong></h2>\nThe indictment, returned in December 2025, charges both men with two counts of conspiracy and one count of conspiracy to commit wire <a class=\"wpil_keyword_link\" href=\"https://cyble.com/cybercrime/fraud/\" rel=\"noopener\" target=\"_blank\" title=\"fraud\">fraud</a>. El Mainy also faces two counts of aggravated identity theft and five counts of wire fraud.\n\nProsecutors say the case <a href=\"https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted\" rel=\"nofollow noopener\" target=\"_blank\">covers three stretches of alleged activity</a>:\n<ul>\n \t<li>2020 to 2021: Hacking and stealing <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> from more than 60 companies, many of them in the US.</li>\n \t<li>2023 to 2025: Running BreachForums together.</li>\n \t<li>2023 to 2025: El Mainy's alleged extortion of at least 30 victims.</li>\n</ul>\n<h2><strong>How ShinyHunters Became One Man's Name</strong></h2>\nAccording to the indictment, <a href=\"https://thecyberexpress.com/shinyhunters-dls-operation-shinycorp-2-espeon/\" rel=\"noopener\" target=\"_blank\">ShinyHunters</a> started as a France-based group by January 2020. It broke into company systems, stole confidential information and sold it on <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-the-dark-web/\" title=\"dark web\">dark web</a> forums such as RaidForums.\n\nBy 2023, prosecutors say, El Mainy had taken the ShinyHunters name for his own activities. Between July 2023 and June 2025, he allegedly targeted at least 30 victims, demanded more than $30 million and was paid more than $6.9 million.\n\nIn some cases, he allegedly helped carry out the hacks. In others, he handled only the extortion after someone else had broken in. Prosecutors say he sometimes told victims that ShinyHunters had stolen the data when it had not, offering what they describe as extortion as a service.\n\nHe also allegedly promised to delete stolen data once paid, but did not always do so. And according to the US Attorney, he cheated other hackers by lying about how much ransom he received and keeping more than his share.\n<h2><strong>The Rise of BreachForums</strong></h2>\nEl Mainy and Lenoir allegedly set up BreachForums in June 2023 as a place to buy and sell hacked data. Under the ShinyHunters name, El Mainy allegedly presented himself as its owner.\n\nBy March 2025, the forum had more than 292,000 members. El Mainy also allegedly sold data there himself, including, in January 2024, a database of 70 million customer records with social <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/\" title=\"security\">security</a> numbers, hacked from a telecommunications company.\n<h2><strong>A Plan to Confuse Investigators</strong></h2>\nOne detail stands out. Prosecutors say El Mainy expected he might be arrested and planned for it.\n\nHe allegedly shared access to accounts tied to the ShinyHunters name so that others could keep operating if he was caught. The aim, according to the indictment, was to make law enforcement question whether they had the right \"ShinyHunters\" in custody.\n<h2><strong>Earlier ShinyHunters Arrests</strong></h2>\nThis is not the first case against the group. A 2021 indictment charged three other members. One of them, Sebastien Raoult, was extradited to the US and sentenced to three years in prison in 2024. At his sentencing, the court estimated losses caused by ShinyHunters in 2020 and 2021 at more than $6 million.\n<h2><strong>Where the Case Stands</strong></h2>\nEl Mainy has been in French custody since June 2025, and Lenoir since September 2025. The <a href=\"https://thecyberexpress.com/medicare-fraud-scheme-lab-owner-back/\" rel=\"noopener\" target=\"_blank\">FBI</a> Seattle Field Office led the investigation, working closely with French authorities, including the Tribunal judiciaire de Paris and the Brigade de lutte contre la cybercriminalité.\n\nIf convicted on the US charges, the conspiracy to commit wire fraud count alone carries up to 27 years in prison, and aggravated identity theft carries a mandatory two years.\n\nAn indictment is an allegation. Both men are presumed innocent unless proven guilty in a court of law.",
     "link": "https://thecyberexpress.com/shinyhunters-members-behind-breachforums/",
@@ -274,16 +264,6 @@
     "source": "thecyberexpress.com",
     "category": "Data Breach",
     "importance_score": 1400,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-    "published": "2026-11-10T21:55:03",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1375,
     "also_covered_by": []
   },
   {
@@ -387,16 +367,6 @@
     "also_covered_by": []
   },
   {
-    "title": "New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts",
-    "summary": "<p>A newly disclosed phishing kit called SOURCEKIT lists Gmail and Outlook among its built-in targets and advertises the ability to steal both passwords and signed-in browser sessions. The service also lists Yahoo and AOL and claims to support custom targets. The disclosure identifies infrastructure tied to the kit, but it does not confirm that any [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-sourcekit/\">New SOURCEKIT Browser-in-the-Middle Phishing Kit Targets Gmail and Outlook Accounts</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/new-sourcekit/",
-    "published": "2026-12-24T14:54:38",
-    "source": "cybersecuritynews.com",
-    "category": "Vulnerability",
-    "importance_score": 1301,
-    "also_covered_by": []
-  },
-  {
     "title": "Threat landscape for industrial automation systems. Q3 2026",
     "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
     "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
@@ -467,16 +437,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-    "summary": "<p>Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exchange app. The same campaign used a fake fleet-tracking download to target Windows computers and phishing pages to capture [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-target-trucking-firms/\">Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-    "published": "2026-12-24T16:03:50",
-    "source": "cybersecuritynews.com",
-    "category": "Phishing / Scams",
-    "importance_score": 1212,
-    "also_covered_by": []
-  },
-  {
     "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
     "summary": "<p>Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/\">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
     "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
@@ -484,16 +444,6 @@
     "source": "unit42.paloaltonetworks.com",
     "category": "Vulnerability",
     "importance_score": 1202,
-    "also_covered_by": []
-  },
-  {
-    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-    "published": "2026-11-18T02:52:04",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1176,
     "also_covered_by": []
   },
   {
@@ -594,16 +544,6 @@
     "source": "bleepingcomputer.com",
     "category": "Vulnerability",
     "importance_score": 1035,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-    "published": "2026-12-09T00:42:14",
-    "source": "krebsonsecurity.com",
-    "category": "Vulnerability",
-    "importance_score": 1000,
     "also_covered_by": []
   },
   {
@@ -777,16 +717,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-    "summary": "<p>Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/debian-anacron-backdoor/\">Google Uncovers Year-Old Backdoor in Debian&#8217;s Anacron That Executes Hidden Payloads as Root</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-    "published": "2026-12-25T02:41:25",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 851,
-    "also_covered_by": []
-  },
-  {
     "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
     "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
     "link": "https://securelist.com/structured-approach-to-siem-operations/122372/",
@@ -797,16 +727,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-    "published": "2026-12-21T23:05:56",
-    "source": "krebsonsecurity.com",
-    "category": "Other",
-    "importance_score": 841,
-    "also_covered_by": []
-  },
-  {
     "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
     "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
     "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
@@ -814,16 +734,6 @@
     "source": "securelist.com",
     "category": "Vulnerability",
     "importance_score": 839,
-    "also_covered_by": []
-  },
-  {
-    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "published": "2026-11-21T00:36:39",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 835,
     "also_covered_by": []
   },
   {
@@ -937,16 +847,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
-    "summary": "<p>Hackers turned GitHub repositories into malware traps, planting Windows executables in release downloads and targeting developer secrets stored in GitHub Actions. The activity also reached the Python Package Index (PyPI), where two malicious versions of pyxcp, a package used to communicate with automotive and embedded control units, were published on December 9, 2026. Both versions [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/\">Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/",
-    "published": "2026-12-24T14:32:16",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 725,
-    "also_covered_by": []
-  },
-  {
     "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
     "summary": "<p>The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records.</p>\n<p>The post <a href=\"https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/\">USPS confirms cyberattack after extortion group claims theft of customer, employee data</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
     "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
@@ -977,16 +877,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Lawmakers Probe Data Security at ID Verification Firms",
-    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-    "published": "2026-12-02T15:17:48",
-    "source": "krebsonsecurity.com",
-    "category": "Data Breach",
-    "importance_score": 708,
-    "also_covered_by": []
-  },
-  {
     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
     "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -994,16 +884,6 @@
     "source": "bleepingcomputer.com",
     "category": "Data Breach",
     "importance_score": 695,
-    "also_covered_by": []
-  },
-  {
-    "title": "Who Runs the Ransomware Group Qilin?",
-    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
-    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-    "published": "2026-11-11T18:06:01",
-    "source": "krebsonsecurity.com",
-    "category": "Ransomware",
-    "importance_score": 655,
     "also_covered_by": []
   },
   {
@@ -1057,16 +937,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
-    "summary": "<p>Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 million records from six production database tables in nine minutes. Microsoft confirmed the types of information extracted, but the record [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/microsoft-finds-artex-hackers/\">Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-    "published": "2026-12-24T15:30:57",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 614,
-    "also_covered_by": []
-  },
-  {
     "title": "Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction",
     "summary": "<p>Security researchers demonstrated that an AirDrop authentication flaw could let an attacker take control of a nearby iPhone without the owner touching it, even with AirDrop set to Contacts Only. Calif researcher Stefan Esser disclosed the findings on December 24, 2026, after testing a five-stage attack on an iPhone 18 Pro running iOS 27.3. Apple [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/apple-airdrop-flaw/\">Apple AirDrop Flaw Lets Hackers Take Control of iPhones Without User Interaction</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/apple-airdrop-flaw/",
@@ -1074,16 +944,6 @@
     "source": "gbhackers.com",
     "category": "Policy / Law",
     "importance_score": 610,
-    "also_covered_by": []
-  },
-  {
-    "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-    "summary": "<p>CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services after detecting the activity. It said those services were back online when it notified the Bombay Stock Exchange and the [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/csb-bank-cyber-incident/\">CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-    "published": "2026-12-24T17:33:56",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 606,
     "also_covered_by": []
   },
   {
@@ -1107,16 +967,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
-    "summary": "<p>A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did not report finding it in use against iPhone owners. Apple had [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/zero-click-airdrop-attack/\">Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
-    "published": "2026-12-25T03:56:08",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 596,
-    "also_covered_by": []
-  },
-  {
     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
     "summary": "<p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/\">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
@@ -1124,16 +974,6 @@
     "source": "microsoft.com",
     "category": "Vulnerability",
     "importance_score": 588,
-    "also_covered_by": []
-  },
-  {
-    "title": "Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login",
-    "summary": "<p>WordPress plugin flaws allowed backdoors to be planted on six websites without requiring a WordPress login, according to campaign records captured on December 23, 2026. A seventh site ran an attacker’s test file but rejected the backdoor. Twelve other hostnames stored an uploaded file, though the records do not show those files running. The six [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/\">Hackers Exploit WordPress File-Upload Plugins Flaws to Plant Hidden Backdoors Without Login</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/wordpress-file-upload-plugins-flaws/",
-    "published": "2026-12-24T09:52:07",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
-    "importance_score": 558,
     "also_covered_by": []
   },
   {
@@ -1304,26 +1144,6 @@
     "source": "gbhackers.com",
     "category": "Policy / Law",
     "importance_score": 468,
-    "also_covered_by": []
-  },
-  {
-    "title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks",
-    "summary": "<p>On December 23, 2026, Palo Alto Networks announced plans to acquire Terra Security. This company uses AI agents to test enterprise defenses. The deal would bring Terra’s continuous penetration testing into Cortex, Palo Alto Networks’ security operations platform. The company expects to close the transaction in its fiscal third quarter of 2027, subject to customary [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/\">Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security/",
-    "published": "2026-12-24T09:49:36",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 463,
-    "also_covered_by": []
-  },
-  {
-    "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
-    "summary": "<p>Six malicious Chrome extensions posed as unofficial Rust companion tools to steal Steam session cookies and trick players into approving trades that could drain their inventories. Published under the names Rust+WebHelp and Rust+ Helper, the extensions offered working features such as server browsing and game news. The session theft ran in the background, so a [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/six-malicious-chrome-extensions/\">Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/six-malicious-chrome-extensions/",
-    "published": "2026-12-24T13:51:28",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 461,
     "also_covered_by": []
   },
   {
@@ -1594,16 +1414,6 @@
     "source": "malwarebytes.com",
     "category": "Policy / Law",
     "importance_score": 332,
-    "also_covered_by": []
-  },
-  {
-    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-    "published": "2026-12-11T13:07:34",
-    "source": "krebsonsecurity.com",
-    "category": "Policy / Law",
-    "importance_score": 326,
     "also_covered_by": []
   },
   {
@@ -2344,16 +2154,6 @@
     "source": "cyberscoop.com",
     "category": "AI & Security",
     "importance_score": 121,
-    "also_covered_by": []
-  },
-  {
-    "title": "Want to Rent an Internet Address at the White House?",
-    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-    "published": "2026-11-05T04:36:17",
-    "source": "krebsonsecurity.com",
-    "category": "Other",
-    "importance_score": 115,
     "also_covered_by": []
   },
   {

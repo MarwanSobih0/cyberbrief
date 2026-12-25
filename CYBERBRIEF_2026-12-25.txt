@@ -1,10 +1,10 @@
 CYBERBRIEF • DAILY THREAT INTELLIGENCE
-Generated: Friday, December 25, 2026 - 11:53 UTC
+Generated: Friday, December 25, 2026 - 11:55 UTC
 ================================================================================
 
-Total topics: 307    •    Scanned raw articles: 314
+Total topics: 287    •    Scanned raw articles: 294
 Severity breakdown:
-  CRITICAL: 18  |  HIGH: 9  |  MEDIUM: 56  |  LOW: 224
+  CRITICAL: 18  |  HIGH: 8  |  MEDIUM: 48  |  LOW: 213
 
 Top 7 active threats:
 
@@ -58,6 +58,6 @@ Security Tips:
 • Enable multi-factor authentication (MFA) on email, banking, and admin accounts.
 • Keep browsers, VPNs, and endpoint security fully patched.
 
-Scanned 314 articles • Top 7 topics selected
+Scanned 294 articles • Top 7 topics selected
 Next planned auto-update: 08:00 AM UTC
 Stay safe, stay sharp!
