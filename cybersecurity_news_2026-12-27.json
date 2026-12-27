@@ -277,6 +277,16 @@
     "also_covered_by": []
   },
   {
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "published": "2026-12-16T03:00:29",
+    "source": "krebsonsecurity.com",
+    "category": "Data Breach",
+    "importance_score": 1404,
+    "also_covered_by": []
+  },
+  {
     "title": "The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums",
     "summary": "<p><img alt=\"ShinyHunters Indictment Alleges\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"941\" src=\"https://thecyberexpress.com/wp-content/uploads/ShinyHunters-Indictment-Alleges.webp\" title=\"The Faces Behind ShinyHunters: US Charges Two French Hackers Over BreachForums 9\" width=\"1672\" /></p>ShinyHunters has been one of the best-known names in cybercrime for years. Now US prosecutors say they know who was behind it.\n\nAn indictment unsealed in federal court in Washington state names two French men, Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, as members of the group.\n\nProsecutors also accuse them of running <a href=\"https://thecyberexpress.com/breachforums-seized-by-fbi-salesforce-threats/\" rel=\"noopener\" target=\"_blank\">BreachForums</a>, which grew into one of the largest English-language <a href=\"https://thecyberexpress.com/blacklotus-uefi-bootkit-hacking-forums/\" rel=\"noopener\" target=\"_blank\">hacking forums</a> in the world.\n\nBoth men were arrested in France in 2025 and are being prosecuted there.\n<h2><strong>What the ShinyHunters Indictment Alleges</strong></h2>\nThe indictment, returned in December 2025, charges both men with two counts of conspiracy and one count of conspiracy to commit wire <a class=\"wpil_keyword_link\" href=\"https://cyble.com/cybercrime/fraud/\" rel=\"noopener\" target=\"_blank\" title=\"fraud\">fraud</a>. El Mainy also faces two counts of aggravated identity theft and five counts of wire fraud.\n\nProsecutors say the case <a href=\"https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted\" rel=\"nofollow noopener\" target=\"_blank\">covers three stretches of alleged activity</a>:\n<ul>\n \t<li>2020 to 2021: Hacking and stealing <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> from more than 60 companies, many of them in the US.</li>\n \t<li>2023 to 2025: Running BreachForums together.</li>\n \t<li>2023 to 2025: El Mainy's alleged extortion of at least 30 victims.</li>\n</ul>\n<h2><strong>How ShinyHunters Became One Man's Name</strong></h2>\nAccording to the indictment, <a href=\"https://thecyberexpress.com/shinyhunters-dls-operation-shinycorp-2-espeon/\" rel=\"noopener\" target=\"_blank\">ShinyHunters</a> started as a France-based group by January 2020. It broke into company systems, stole confidential information and sold it on <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-the-dark-web/\" title=\"dark web\">dark web</a> forums such as RaidForums.\n\nBy 2023, prosecutors say, El Mainy had taken the ShinyHunters name for his own activities. Between July 2023 and June 2025, he allegedly targeted at least 30 victims, demanded more than $30 million and was paid more than $6.9 million.\n\nIn some cases, he allegedly helped carry out the hacks. In others, he handled only the extortion after someone else had broken in. Prosecutors say he sometimes told victims that ShinyHunters had stolen the data when it had not, offering what they describe as extortion as a service.\n\nHe also allegedly promised to delete stolen data once paid, but did not always do so. And according to the US Attorney, he cheated other hackers by lying about how much ransom he received and keeping more than his share.\n<h2><strong>The Rise of BreachForums</strong></h2>\nEl Mainy and Lenoir allegedly set up BreachForums in June 2023 as a place to buy and sell hacked data. Under the ShinyHunters name, El Mainy allegedly presented himself as its owner.\n\nBy March 2025, the forum had more than 292,000 members. El Mainy also allegedly sold data there himself, including, in January 2024, a database of 70 million customer records with social <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/\" title=\"security\">security</a> numbers, hacked from a telecommunications company.\n<h2><strong>A Plan to Confuse Investigators</strong></h2>\nOne detail stands out. Prosecutors say El Mainy expected he might be arrested and planned for it.\n\nHe allegedly shared access to accounts tied to the ShinyHunters name so that others could keep operating if he was caught. The aim, according to the indictment, was to make law enforcement question whether they had the right \"ShinyHunters\" in custody.\n<h2><strong>Earlier ShinyHunters Arrests</strong></h2>\nThis is not the first case against the group. A 2021 indictment charged three other members. One of them, Sebastien Raoult, was extradited to the US and sentenced to three years in prison in 2024. At his sentencing, the court estimated losses caused by ShinyHunters in 2020 and 2021 at more than $6 million.\n<h2><strong>Where the Case Stands</strong></h2>\nEl Mainy has been in French custody since June 2025, and Lenoir since September 2025. The <a href=\"https://thecyberexpress.com/medicare-fraud-scheme-lab-owner-back/\" rel=\"noopener\" target=\"_blank\">FBI</a> Seattle Field Office led the investigation, working closely with French authorities, including the Tribunal judiciaire de Paris and the Brigade de lutte contre la cybercriminalité.\n\nIf convicted on the US charges, the conspiracy to commit wire fraud count alone carries up to 27 years in prison, and aggravated identity theft carries a mandatory two years.\n\nAn indictment is an allegation. Both men are presumed innocent unless proven guilty in a court of law.",
     "link": "https://thecyberexpress.com/shinyhunters-members-behind-breachforums/",
@@ -284,6 +294,16 @@
     "source": "thecyberexpress.com",
     "category": "Data Breach",
     "importance_score": 1400,
+    "also_covered_by": []
+  },
+  {
+    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+    "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+    "published": "2026-11-10T21:55:03",
+    "source": "krebsonsecurity.com",
+    "category": "Vulnerability",
+    "importance_score": 1375,
     "also_covered_by": []
   },
   {
@@ -457,6 +477,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
+    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+    "published": "2026-11-18T02:52:04",
+    "source": "krebsonsecurity.com",
+    "category": "Vulnerability",
+    "importance_score": 1176,
+    "also_covered_by": []
+  },
+  {
     "title": "New Rekoobe Backdoor Targets Linux Systems to Execute Remote Commands",
     "summary": "<p>An incident response investigation uncovered a new variant of the Rekoobe Linux backdoor. In its December 18, 2026, report, the team described a 64-bit Executable and Linkable Format (ELF) implant derived from the open-source Tiny Shell backdoor. The recovered sample listened on TCP port 35895 across all IPv4 interfaces, giving an authenticated operator an interactive [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/rekoobe-backdoor-linux-systems-2/\">New Rekoobe Backdoor Targets Linux Systems to Execute Remote Commands</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/rekoobe-backdoor-linux-systems-2/",
@@ -517,16 +547,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi",
-    "summary": "<p>Apple has fixed a security vulnerability that could let an attacker intercept traffic from an iPhone or Mac on an untrusted network. Tracked as CVE-2026-114015, the issue affects the software that checks whether an encrypted connection is going to the right destination. Apple released the fix on December 21, 2026, in iOS 27.3.1 and iPadOS [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/apple-tls-vulnerability/\">Apple TLS Flaw Lets Hackers Intercept iPhone and Mac Traffic on Public Wi-Fi</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/apple-tls-vulnerability/",
-    "published": "2026-12-26T03:31:32",
-    "source": "cybersecuritynews.com",
-    "category": "Ransomware",
-    "importance_score": 1050,
-    "also_covered_by": []
-  },
-  {
     "title": "Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist",
     "summary": "<p><img alt=\"Christmas cyber security\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"941\" src=\"https://thecyberexpress.com/wp-content/uploads/Christmas-cyber-security.webp\" title=\"Before You Log Off for Christmas, Australia&#039;s Cyber Agency Has a Checklist 14\" width=\"1672\" /></p>Christmas cyber security has a blind spot, and Australia's cyber agency wants organisations to fix it before everyone logs off. Fewer staff and less monitoring over the <a href=\"https://thecyberexpress.com/holiday-season-cyber-scams/\" rel=\"noopener\" target=\"_blank\">holidays</a> can leave organisations more exposed, according to the Australian Signals Directorate's Australian Cyber Security Centre (ASD's ACSC).\n\n\"Cyber threats don't take holidays,\" it said, urging businesses, critical infrastructure operators and families to act now.\n\nIts advice for the biggest organisations is unusually blunt: block suspicious traffic first and check later.\n<h2><strong>Why Christmas Is a Risky Time</strong></h2>\nThe holiday period creates a simple problem. When teams are on leave, there are fewer people watching systems and fewer people ready to respond if something goes wrong.\n\nASD's ACSC says businesses and individuals can also face more <a href=\"https://thecyberexpress.com/uae-phishing-emails-cyberattacks/\" rel=\"noopener\" target=\"_blank\">phishing</a>, scams and other <a href=\"https://thecyberexpress.com/asd-cyber-threat-report/\" rel=\"noopener\" target=\"_blank\">cyber risks</a> over this time. Its guidance is split into three groups: critical infrastructure, small and medium businesses, and individuals and families.\n<h4><span style=\"color: #ff0000;\"><strong><span style=\"color: #000000;\">Scams tend to spike around Christmas, from fake delivery texts to bogus deals.</span> <a href=\"https://cyble.com/whitepapers/holiday-scams-free-ebook/?utm_source=holiday-scams-free-ebook/&amp;utm_medium=TheCyberExpressWebsite&amp;utm_campaign=Holiday-Scam\" rel=\"nofollow noopener\" target=\"_blank\">Here's what to look out for</a>.</strong></span></h4>\n<h2><strong>Christmas Cyber Security for Critical Infrastructure</strong></h2>\nFor <a href=\"https://thecyberexpress.com/ci-fortify-guide-for-critical-systems/\" rel=\"noopener\" target=\"_blank\">critical infrastructure </a>owners and operators, the agency lists four priorities to tackle before teams sign off:\n<ol>\n \t<li><strong>Partner.</strong> Join the ASD <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/cyber-news/\" title=\"Cyber\">Cyber</a> Security Partnership Program and connect to its Cyber Threat Intelligence Sharing (CTIS) platform, which helps automatically block known indicators of compromise.</li>\n \t<li><strong>Respond quickly.</strong> Confirm holiday <a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-incident-response/\" rel=\"noopener\" target=\"_blank\" title=\"incident response\">incident response</a> arrangements, including who to contact and how fast they can act.</li>\n \t<li><strong>Reduce your attack surface.</strong> Cut unnecessary <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-internet/\" title=\"internet\">internet</a> exposure, disconnect systems that aren't essential or have no clear owner, and restrict access outside business hours where it isn't needed.</li>\n \t<li><strong>Block first, confirm later.</strong> Lower the threshold for blocking suspicious traffic and give incident response teams the power to act fast.</li>\n</ol>\nThat last point stands out. ASD's ACSC is asking operators to adopt an <strong>\"</strong><a href=\"https://www.cyber.gov.au/news/get-cyber-ready-before-christmas\" rel=\"nofollow noopener\" target=\"_blank\">assume breach</a><strong>\"</strong> mindset, blocking unknown traffic by default where it is operationally safe and verifying threats afterwards. In other words, it would rather an organisation block something harmless than miss something dangerous while staff are away.\n<h2><strong>What Small and Medium Businesses Should Do</strong></h2>\nCybercriminals target businesses of every size, the agency says. Before closing for the break, small businesses should:\n<ul>\n \t<li><strong>Watch for <a class=\"wpil_keyword_link\" href=\"https://cyble.com/knowledge-hub/what-is-phishing/\" rel=\"noopener\" target=\"_blank\" title=\"phishing\">phishing</a> and scams.</strong> Verify callers, especially if they ask you to install software.</li>\n \t<li><strong>Secure accounts and systems.</strong> Turn off internet access for systems and devices that aren't needed while the business is closed.</li>\n \t<li><strong>Keep software updated.</strong> Install updates as soon as possible.</li>\n \t<li><strong>Back up important information,</strong> including an offline copy.</li>\n</ul>\nBusinesses that use an outside IT provider should ask them to update internet-facing systems and take unnecessary systems offline before the holidays.\n<h2><strong>Advice for Families</strong></h2>\nAt home, the steps are similar:\n<ul>\n \t<li>Be alert to suspicious messages, and know what to do if your personal information is exposed in a <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/what-is-data/\" title=\"data\">data</a> breach.</li>\n \t<li>Use passkeys or long, unique passphrases, and turn on <a href=\"https://thecyberexpress.com/phishing-attacks/\" rel=\"noopener\" target=\"_blank\">multi-factor authentication</a>.</li>\n \t<li>Install software updates when they become available.</li>\n \t<li>Back up important files and settings so they can be recovered.</li>\n</ul>\n<h2><strong>The Common Thread in Christmas Cyber Security Advice</strong></h2>\nAcross all three groups, the message is the same: reduce what attackers can reach before the break, keep systems updated and have a backup plan. For larger organisations, there is an extra layer.\n\nDecide now who can act if something goes wrong, because waiting until an incident starts could cost valuable time when teams are thin.\n<h2><strong>How to Report an Incident</strong></h2>\nAnyone who spots suspicious cyber activity, an incident or a <a class=\"wpil_keyword_link\" href=\"https://thecyberexpress.com/firewall-daily/vulnerabilities/\" title=\"vulnerability\">vulnerability</a> can report it through ReportCyber or call the Australian Cyber Security Hotline on 1300 CYBER1 (1300 292 371).\n\n\"Don't wait until the holiday break,\" ASD's ACSC said. \"Take action now to help protect yourself and your organisation.\"",
     "link": "https://thecyberexpress.com/christmas-cyber-security-warning/",
@@ -564,6 +584,16 @@
     "source": "bleepingcomputer.com",
     "category": "Vulnerability",
     "importance_score": 1042,
+    "also_covered_by": []
+  },
+  {
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "published": "2026-12-09T00:42:14",
+    "source": "krebsonsecurity.com",
+    "category": "Vulnerability",
+    "importance_score": 1000,
     "also_covered_by": []
   },
   {
@@ -647,6 +677,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+    "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "published": "2026-12-21T23:05:56",
+    "source": "krebsonsecurity.com",
+    "category": "Other",
+    "importance_score": 841,
+    "also_covered_by": []
+  },
+  {
     "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
     "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
     "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
@@ -654,6 +694,16 @@
     "source": "securelist.com",
     "category": "Vulnerability",
     "importance_score": 839,
+    "also_covered_by": []
+  },
+  {
+    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+    "published": "2026-11-21T00:36:39",
+    "source": "krebsonsecurity.com",
+    "category": "Ransomware",
+    "importance_score": 835,
     "also_covered_by": []
   },
   {
@@ -807,16 +857,6 @@
     "also_covered_by": []
   },
   {
-    "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
-    "summary": "<p>Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members. That figure describes the scope of the investigation, not the number [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kfc-japan-data-breach/\">KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/kfc-japan-data-breach/",
-    "published": "2026-12-25T12:45:18",
-    "source": "cybersecuritynews.com",
-    "category": "Data Breach",
-    "importance_score": 752,
-    "also_covered_by": []
-  },
-  {
     "title": "Singapore healthcare data breach impacts 1.1 million people",
     "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -834,6 +874,16 @@
     "source": "thehackernews.com",
     "category": "Other",
     "importance_score": 713,
+    "also_covered_by": []
+  },
+  {
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "published": "2026-12-02T15:17:48",
+    "source": "krebsonsecurity.com",
+    "category": "Data Breach",
+    "importance_score": 708,
     "also_covered_by": []
   },
   {
@@ -857,16 +907,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-    "summary": "<p>Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/debian-anacron-backdoor/\">Google Uncovers Year-Old Backdoor in Debian&#8217;s Anacron That Executes Hidden Payloads as Root</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-    "published": "2026-12-25T02:41:25",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 701,
-    "also_covered_by": []
-  },
-  {
     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -874,6 +914,16 @@
     "source": "bleepingcomputer.com",
     "category": "Other",
     "importance_score": 661,
+    "also_covered_by": []
+  },
+  {
+    "title": "Who Runs the Ransomware Group Qilin?",
+    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+    "published": "2026-11-11T18:06:01",
+    "source": "krebsonsecurity.com",
+    "category": "Ransomware",
+    "importance_score": 655,
     "also_covered_by": []
   },
   {
@@ -914,16 +964,6 @@
     "source": "infosecurity-magazine.com",
     "category": "Vulnerability",
     "importance_score": 624,
-    "also_covered_by": []
-  },
-  {
-    "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
-    "summary": "<p>Italian payments group Nexi says hackers stole payment card data linked to approximately 42,000 transactions after gaining unauthorized access to one of its systems. The stolen data included card security codes, known as CVVs, in a limited number of cases. Contact details were taken in fewer cases still. Nexi detected the intrusion on December 10, [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/nexi-data-breach/\">Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/nexi-data-breach/",
-    "published": "2026-12-26T13:22:23",
-    "source": "cybersecuritynews.com",
-    "category": "Data Breach",
-    "importance_score": 604,
     "also_covered_by": []
   },
   {
@@ -1137,36 +1177,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-    "summary": "<p>New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter told RNZ that the shutdown contained the attack and that core police [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/new-zealand-police-cyberattack/\">Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
-    "published": "2026-12-27T07:24:54",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 459,
-    "also_covered_by": []
-  },
-  {
-    "title": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
-    "summary": "<p>Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the likely target. JFrog did not confirm that [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/hugging-face-ai-models-attacks/\">Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
-    "published": "2026-12-27T05:50:22",
-    "source": "cybersecuritynews.com",
-    "category": "AI & Security",
-    "importance_score": 454,
-    "also_covered_by": []
-  },
-  {
-    "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
-    "summary": "<p>The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received a separate kernel update, while Kali [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/kali-linux-2026-4-release/\">Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
-    "published": "2026-12-27T02:25:06",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 450,
-    "also_covered_by": []
-  },
-  {
     "title": "Mobile phishing on employee devices is up 380%",
     "summary": "<p>A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company&#8217;s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees clicked malicious links grew 110% in &#8230; <a href=\"https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/\" rel=\"nofollow\">More <span class=\"meta-nav\">&#8594;</span></a></p>\n<p>The post <a href=\"https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/\">Mobile phishing on employee devices is up 380%</a> appeared first on <a href=\"https://www.helpnetsecurity.com\">Help Net Security</a>.</p>",
     "link": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
@@ -1174,16 +1184,6 @@
     "source": "helpnetsecurity.com",
     "category": "Phishing / Scams",
     "importance_score": 450,
-    "also_covered_by": []
-  },
-  {
-    "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
-    "summary": "<p>A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did not report finding it in use against iPhone owners. Apple had [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/zero-click-airdrop-attack/\">Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
-    "published": "2026-12-25T03:56:08",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 446,
     "also_covered_by": []
   },
   {
@@ -1357,6 +1357,16 @@
     "also_covered_by": []
   },
   {
+    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "published": "2026-12-11T13:07:34",
+    "source": "krebsonsecurity.com",
+    "category": "Policy / Law",
+    "importance_score": 326,
+    "also_covered_by": []
+  },
+  {
     "title": "Coinbase Confirms Christmas Day Exploit, Estimated $85.6 Million Stolen",
     "summary": "<p>Coinbase confirmed on December 25 that an attacker exploited a defect in its deposit-processing software to steal corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the issue on Christmas morning and patched it. Coinbase said customer funds and corporate operations were unaffected. Blockchain analytics firm Lookonchain estimated the theft at $85.6 million, [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/coinbase-confirms-christmas-day-exploit/\">Coinbase Confirms Christmas Day Exploit, Estimated $85.6 Million Stolen</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/coinbase-confirms-christmas-day-exploit/",
@@ -1367,16 +1377,6 @@
     "also_covered_by": []
   },
   {
-    "title": "How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing",
-    "summary": "<p>Gold, palladium, and silver are the reason connector contacts stay reliable after thousands of mating cycles. They are also some of the most expensive line items on a connector bill of materials. When precious metal prices climb, every extra micron of plating on a part that does not need it turns directly into lost margin. [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/\">How Selective Reel-to-Reel Electroplating Reduces Precious Metal Costs in Connector Manufacturing</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/how-selective-reel-to-reel-electroplating-reduces-precious-metal-costs-in-connector-manufacturing/",
-    "published": "2026-12-25T17:15:52",
-    "source": "cybersecuritynews.com",
-    "category": "Policy / Law",
-    "importance_score": 320,
-    "also_covered_by": []
-  },
-  {
     "title": "Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data",
     "summary": "<p>Hackers planted a credit card skimmer on more than 300 payment pages across eight countries, targeting portals people use to pay parking fines, utility bills and property taxes. Guardio Labs named the operation PartyLine and linked it to PaperCut. This November 2026 compromise exposed about 80 US newspaper checkouts through a shared payment form. Researchers [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/hackers-compromise-300-payment-pages/\">Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/hackers-compromise-300-payment-pages/",
@@ -1384,16 +1384,6 @@
     "source": "gbhackers.com",
     "category": "Policy / Law",
     "importance_score": 318,
-    "also_covered_by": []
-  },
-  {
-    "title": "Japan’s My Number Portal Breach May Expose 300,000 People’s Data and Bank Account Numbers",
-    "summary": "<p>Japan’s Digital Agency said on December 25 that a cyberattack on two application systems connected to Mynaportal may have exposed personal information belonging to about 300,000 people. Names and addresses account for most of the potential exposure. The agency’s incident notice said the records may also contain national identification numbers for about 9,000 people and [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/japan-my-number-portal-breach/\">Japan&#8217;s My Number Portal Breach May Expose 300,000 People&#8217;s Data and Bank Account Numbers</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
-    "link": "https://cybersecuritynews.com/japan-my-number-portal-breach/",
-    "published": "2026-12-25T15:23:10",
-    "source": "cybersecuritynews.com",
-    "category": "Other",
-    "importance_score": 316,
     "also_covered_by": []
   },
   {
@@ -1994,6 +1984,16 @@
     "source": "cyberscoop.com",
     "category": "Ransomware",
     "importance_score": 116,
+    "also_covered_by": []
+  },
+  {
+    "title": "Want to Rent an Internet Address at the White House?",
+    "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+    "published": "2026-11-05T04:36:17",
+    "source": "krebsonsecurity.com",
+    "category": "Other",
+    "importance_score": 115,
     "also_covered_by": []
   },
   {
