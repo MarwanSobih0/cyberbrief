@@ -184,7 +184,9 @@
     "source": "cybersecuritynews.com",
     "category": "Vulnerability",
     "importance_score": 1817,
-    "also_covered_by": []
+    "also_covered_by": [
+      "gbhackers.com"
+    ]
   },
   {
     "title": "Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes",
@@ -537,6 +539,16 @@
     "also_covered_by": []
   },
   {
+    "title": "GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval",
+    "summary": "<p>A high-severity authorization flaw in GROWI, the open-source wiki platform, lets blocked users reactivate their own accounts without any administrator action. The maintainers published the advisory (GHSA-fv4h-6phg-fmv2) on December 28, 2026. They rate it High, with a CVSS score of 8.1. GROWI Security Flaw The invitation activation API did not check that the caller was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/growi-security-flaw/\">GROWI Flaw Lets Suspended Users Regain Access to Private Company Pages Without Approval</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/growi-security-flaw/",
+    "published": "2026-12-29T18:12:08",
+    "source": "gbhackers.com",
+    "category": "Vulnerability",
+    "importance_score": 1068,
+    "also_covered_by": []
+  },
+  {
     "title": "Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution",
     "summary": "<p>Livewire maintainers have patched a critical vulnerability that lets attackers run PHP code on vulnerable Laravel servers without signing in. The flaw affects Livewire 4.3.2 through 4.4.13 when an attacker can reach a component that uses Livewire’s built-in pagination feature. Maintainers released 4.4.14 to fix the issue and say there is no workaround other than [&#8230;]</p>\n<p>The post <a href=\"https://cybersecuritynews.com/laravel-livewire-vulnerability/\">Critical Laravel Livewire Vulnerability Allows Unauthenticated Remote Code Execution</a> appeared first on <a href=\"https://cybersecuritynews.com\">Cyber Security News</a>.</p>",
     "link": "https://cybersecuritynews.com/laravel-livewire-vulnerability/",
@@ -614,16 +626,6 @@
     "source": "bleepingcomputer.com",
     "category": "Vulnerability",
     "importance_score": 1037,
-    "also_covered_by": []
-  },
-  {
-    "title": "Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection",
-    "summary": "<p>Microsoft has warned that websites blocked by Defender for Endpoint Web Protection can still open on iPhones running iOS 27 when Apple’s Connectivity Assist is enabled. The issue can leave phishing pages, malicious websites, and destinations blocked by company policy accessible even when Defender reports a block. The Microsoft 365 Message Center advisory, published December [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/\">Microsoft Warns iOS 27 Connectivity Assist Can Bypass Defender Web Protection</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
-    "published": "2026-12-30T11:34:56",
-    "source": "gbhackers.com",
-    "category": "Phishing / Scams",
-    "importance_score": 1023,
     "also_covered_by": []
   },
   {
@@ -1197,16 +1199,6 @@
     "also_covered_by": []
   },
   {
-    "title": "BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services",
-    "summary": "<p>Researchers disclosed BunkerBuster on December 28, 2026, a Linux kernel vulnerability that can let remote attackers reach services blocked by a host firewall. Tracked as CVE-2026-157642, the flaw affects IPv6 traffic on vulnerable systems. With support from OpenAI, the researchers reproduced the bypass on Ubuntu and Arch Linux. They showed that a restricted service was [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/bunkerbuster-linux-kernel-flaw/\">BunkerBuster Linux Kernel Flaw Allows Attackers to Bypass Firewalls and Access Protected Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
-    "published": "2026-12-30T11:42:41",
-    "source": "gbhackers.com",
-    "category": "Vulnerability",
-    "importance_score": 473,
-    "also_covered_by": []
-  },
-  {
     "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
     "summary": "<p>Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.</p>\n<p>The post <a href=\"https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/\">The Risk of Consumer-to-Corporate Re-Sent Emails</a> appeared first on <a href=\"https://unit42.paloaltonetworks.com\">Unit 42</a>.</p>",
     "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
@@ -1227,16 +1219,6 @@
     "also_covered_by": []
   },
   {
-    "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
-    "summary": "<p>The Reserve Bank of India has directed banks to simulate more than two dozen cyberattack and financial fraud scenarios to assess how well they can protect customer data, funds and critical payment services. Reuters reported on December 30 that the central bank issued a confidential written advisory the previous week, citing three people familiar with [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/\">RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
-    "link": "https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
-    "published": "2026-12-30T11:54:09",
-    "source": "gbhackers.com",
-    "category": "Phishing / Scams",
-    "importance_score": 470,
-    "also_covered_by": []
-  },
-  {
     "title": "ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers",
     "summary": "<p>A Linux kernel vulnerability dubbed ConfusedTCP allows remote attackers to crash unpatched servers that run both IPv4 and IPv6 and expose a TCP port. Publicly disclosed on December 29, 2026, the flaw is tracked as CVE-2026-157840 and carries a reported CVSS 3.1 score of 8.1. It affects the kernel networking stack rather than the application [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/\">ConfusedTCP: 14-Year-Old Linux Kernel Flaw Lets Attackers Remotely Crash Servers</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
     "link": "https://gbhackers.com/confusedtcp-14-year-old-linux-kernel-flaw/",
@@ -1244,6 +1226,16 @@
     "source": "gbhackers.com",
     "category": "Vulnerability",
     "importance_score": 465,
+    "also_covered_by": []
+  },
+  {
+    "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+    "summary": "<p>Researchers at Ikotas Labs have disclosed BunkerBuster, a Linux kernel IPv6 flaw tracked as CVE-2026-157642. It lets a remote attacker reach services that a host firewall explicitly blocks from external access. Linux Firewall Flaw The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet. When [&#8230;]</p>\n<p>The post <a href=\"https://gbhackers.com/linux-firewall-flaw/\">13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services</a> appeared first on <a href=\"https://gbhackers.com\">GBHackers Security | #1 Globally Trusted Cyber Security News Platform</a>.</p>",
+    "link": "https://gbhackers.com/linux-firewall-flaw/",
+    "published": "2026-12-29T18:37:13",
+    "source": "gbhackers.com",
+    "category": "Vulnerability",
+    "importance_score": 463,
     "also_covered_by": []
   },
   {
@@ -1549,16 +1541,6 @@
     "also_covered_by": []
   },
   {
-    "title": "Red Hat takes Ansible Galaxy offline following security breach",
-    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-    "published": "2026-12-29T12:28:42",
-    "source": "bleepingcomputer.com",
-    "category": "Other",
-    "importance_score": 374,
-    "also_covered_by": []
-  },
-  {
     "title": "Hidden Claude Code data collector used on less than 10% of users",
     "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
     "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
@@ -1776,6 +1758,16 @@
     "source": "bleepingcomputer.com",
     "category": "AI & Security",
     "importance_score": 211,
+    "also_covered_by": []
+  },
+  {
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+    "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "published": "2026-12-29T12:28:42",
+    "source": "bleepingcomputer.com",
+    "category": "Other",
+    "importance_score": 209,
     "also_covered_by": []
   },
   {
